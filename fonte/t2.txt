@@ -1,0 +1,320 @@
+320|Não tem mais tempo hoje! Wolfgang tenta mais cedo amanhã à noite.
+321|Wolfgang não consegue entender mapa.
+322|Agora você tem zumbido poderoso no ouvido!
+323|Tem gelo nas veias de Wolfgang!
+324|O gelo está chamando Wolfgang!
+325|Wolfgang se sente quentinho e fofinho de novo.
+326|Acabaram os insetos zumbidores de Wolfgang!
+327|Insetinhos zumbidores têm medo de caverna escura!
+328|Wolfgang ouve sino!
+329|Wolfgang vai ser inseto mais poderoso!
+330|Wolfgang tem sentimentos confusos sobre insetos zumbidores.
+331|Wolfgang ama refresco festivo gelado!
+332|Gorro fofo de tubarão precisa de gelo!
+333|Wolfgang fica afiado com gorro de tubarão.
+334|Wolfgang vai ser elfo mais poderoso!
+335|Wolfgang sabe caminho para redemoinho poderoso!
+336|Wolfgang faz música linda.
+337|Ahh, insetinho zumbidor até que é fofo!
+338|Wolfgang esmaga inseto zumbidor irritante!
+339|Dim-dim! É hora de lutar!
+340|Ah! Lembra Wolfgang de quando era garotinho e decorava parte de baixo da árvore!
+341|Deixa Wolfgang meio triste.
+342|Bah! Vela se recusa a queimar em caverna!
+343|Vela brilha muito à noite!
+344|Ahh, pobre vela não tem alegria.
+345|Um poderoso pau de cutucar!
+346|Oooh, o que tem aí para Wolfgang?
+347|Wolfgang ama decorar árvore.
+348|Wolfgang ama laranja, chocolate e doce!
+349|Ah, não, já é tarde demais. A gente precisa começar mais cedo amanhã à noite.
+350|Este mapa não faz sentido.
+351|Toma essa! Tlim-tlim!
+352|Sentiu esse frio, Lucy?
+353|Que tal a gente ir pro lago congelado, Lucy?
+354|Acho que não vem mais nenhum inseto.
+355|Acho que os insetos sineiros preferem ficar na superfície.
+356|Lá vem!
+357|O pelo dá um toque todo especial.
+358|Ainda bem que esses aí ficam quietos.
+359|Uma geladinha sempre cai bem.
+360|Acho que precisa de gelo.
+361|Hum, estiloso.
+362|O que tem de errado em eu bancar o elfo, Lucy?
+363|É. Aí está o redemoinho gigante mortal.
+364|Será que consigo tocar \"Terra do Bordo\" nisto?
+365|Pelo menos você não é um pássaro... ugh.
+366|Fique longe dessa vela!
+367|Isto vai atrair mais daqueles insetos.
+368|Tá bom, vou poupar a árvore em que isso estiver pendurado.
+369|Caramba, achei que só eu estivesse ouvindo esse tilintar.
+370|Não dá pra acender esse troço aqui embaixo.
+371|Um brilho quentinho desses é sempre bem-vindo à noite.
+372|Esta vela bem que precisa de um pouco de alegria, né?
+373|Eu tinha um desses na cabana.
+374|Oba!
+375|Deixa qualquer árvore mais bonita.
+376|Acho que até que é saudável.
+377|Tarde demais. Tentar noite cedo
+378|Mapa errado
+379|Tlim-tlim-tlim!
+380|Brrr...
+381|Quer dança gelada
+382|Brrr foi embora
+383|Acabou Inseto Zunzum
+384|Inseto Zunzum não gosta caverna
+385|Tlim-tlim-tlim?
+386|Obrigado, Inseto Zunzum
+387|Insetos Zunzum bonzinhos
+388|Bebida brrr
+389|Chapéu de Mordedor Gelado precisa gelo
+390|Chapéu bonito, Mordedor Gelado!
+391|Achou água grande que gira!
+392|Tlim-tlim bonito
+393|Olá, Inseto Zunzum!
+394|Não, Inseto Zunzum!
+395|Tocar de novo!
+396|Deixa amigo bonito
+397|Não toca mais, Inseto Zunzum
+398|Luz não floresce em caverna
+399|Brilho pra noite
+400|Triste? Precisa alegria?
+401|Não não não não...
+402|Tem coisa dentro!
+403|Hummm... Deixa barriga feliz!
+404|Hoje não vai dar, o sol já vai raiar! Amanhã mais cedo volto a tentar!
+405|Com este mapa, a busca vai pro ralo!
+406|Tlim-tlim! É pra você! Huehue!
+407|Com esta frieza, sou só destreza!
+408|É meu destino patinar com desatino!
+409|Hum, perdi toda a minha frieza.
+410|Não vem mais nenhum desses que fazem zum-zum!
+411|No subterrâneo, eles não dão as caras.
+412|Que sino foi esse?
+413|Na morte, oferece proteção.
+414|Ah, os insetos que zumbem!
+415|Fica melhor bem gelado!
+416|Sem gelo, não tem apelo!
+417|Oooh, barbatanas geladas e antenadas!
+418|Três sinos e um laço, olha só como eu passo!
+419|Um redemoinho gigante e perigoso! Que assombroso!
+420|Olha o tom!
+421|Somos amigos? Que alegria!
+422|Ele veio apagar a chama!
+423|Que som bonito eles fazem.
+424|Decorativo e... comemorativo.
+425|Por que será que eles odeiam as festas?
+426|Puxa vida, não acende aqui embaixo. Huehue...
+427|Sob esta chama festiva, a brincadeira se aviva!
+428|Precisa de uma alma cheia de alegria!
+429|E agora vou dar umas boas cutucadas!
+430|Está recheada de coisas boas! Huehue!
+431|Uma meia pra árvore! Uhuuul!
+432|O que esses mortais vão inventar agora?
+433|Tarde demais hoje! Tentar amanhã noite mais cedo.
+434|Mapa confuso. Florp.
+435|Florp! Toma essa!
+436|Garras... frias?
+437|Quero ir patinar. Agora! Florp.
+438|Garras quentes.
+439|Glorph! Inseto demais!
+440|Insetos de sino não gostam de cavernas.
+441|O que ser isso?
+442|Eu ser o maior inseto de sino!
+443|Insetos quietos.
+444|Hummm, bem geladinho.
+445|Precisa de gelo!
+446|Eu ser peixe malvado também!
+447|Eu melhor elfo!
+448|Eu saber onde fica grande redemoinho malvado! Florp!
+449|Ele toca pra mim!
+450|Inseto bonzinho, inseto bonzinho!
+451|Para com isso, inseto mau!
+452|Eu tocar! Eu melhor tocadora!
+453|Som bonito.
+454|Asa de sino barulhenta.
+455|Grr... Vela não funciona aqui embaixo.
+456|Luz pra jogo da noite!
+457|Florp! Cadê alegria?
+458|Hi-hi! Cutuca, cutuca!
+459|Minhas coisas!
+460|Cadê outra meia?
+461|Suculento e doce!
+462|TEMPO INSUFICIENTE. INICIAREI MAIS CEDO AMANHÃ À NOITE
+463|ERRO DE ROTEAMENTO
+464|APRECIE MINHA CONTRAMEDIDA SÔNICA!
+465|SISTEMA DE CONGELAMENTO DE ALVOS ONLINE
+466|PROTOCOLO DE PATINAÇÃO ATIVADO
+467|SISTEMA DE CONGELAMENTO DE ALVOS OFFLINE
+468|LIMITE MÁXIMO DE INSETOS ATINGIDO
+469|ACESSO À CAVERNA NEGADO PARA INSETOS SINEIROS COVARDES
+470|HOSTIS SE APROXIMANDO
+471|OBRIGADO PELO EXOESQUELETO, ORGÂNICO IMUNDO E BARULHENTO
+472|GOSTEI DE SILENCIÁ-LOS
+473|POR QUE É TÃO ALEGRE?
+474|AGRESSIVO, AFIADO... ODEIO GOSTAR DISTO
+475|QUEM OUSA ZOMBAR DE MIM?
+476|ROTA DE NAVEGAÇÃO PARA REDEMOINHO MASSIVO ADQUIRIDA
+477|PRECISO ENCONTRAR UM TOM MAIS AMEAÇADOR
+478|ACEITO SUA LEALDADE
+479|EU TE ENTENDO, MAS VOCÊ AINDA PRECISA MORRER
+480|TOCAREI O TERROR NAS FESTAS
+481|EU PERMITO
+482|EXOESQUELETO TRANSFORMA ONDAS SONORAS EM ARMA. RESPEITÁVEL
+483|A VELA NÃO ACENDERÁ NESTA PROFUNDIDADE.
+484|IMPLANTAÇÃO DO FAROL FESTIVO RECOMENDADA À NOITE
+485|VELA PRECISA DE... ALEGRIA. SENTIMENTOS... ERROERRO
+486|SIMMMM
+487|SE CONTEÚDO BOM, ENTÃO MEU. SENÃO: DOS CARNOSOS
+488|MEIA IMUNDA PARA UMA ÁRVORE IMUNDA
+489|ESTRANHO, MAS BOM
+490|Armadura Tilintante
+491|Escultura de Inseto Sineiro
+492|Esboço de Escultura de Inseto Sineiro
+493|Chá da Alegria Festiva
+494|Meias da Pearl
+495|Gorro de Barbatana Gelada
+496|Gorro de Barbatana
+497|Gorro de Elfo
+498|Mapa do Redemoinho Gigante e Perigoso
+499|Tilintasa
+500|Inseto Sineiro
+501|Sininseto
+502|Casquinhas Tilintantes
+503|Quitinido
+504|Vela do Banquete de Inverno
+505|Atiçador de Lareira
+506|Meia Festiva
+507|Laranja Cristalizada com Chocolate
+508|Agora levar uma badalada vai ser uma coisa boa!
+509|Todo o charme, nada do tilintar.
+510|Brilhante e útil.
+511|Espalhe a alegria e o frio do Banquete de Inverno entre seus inimigos!
+512|Os \"mips\" dela acabaram.
+513|Deixe-se encantar pelo tilintar da quitina!
+514|Tem potencial para uma amizade de curta duração.
+515|Toque o sino e eles virão zumbindo!
+516|Que este belo enfeite sirva de aviso a todas as pragas que tentarem estragar o Banquete de Inverno!
+517|O Banquete de Inverno fica triste sem uma chama festiva e tremeluzente.
+518|Uma meia festiva meio fedida para encher de surpresas.
+519|FICA COM ISSO. EU E VOCÊ, AGORA A GENTE É FAMÍLIA.
+520|EI, PARCEIRO, TALVEZ EU TENHA UMA COISINHA ESPECIAL SÓ PRA VOCÊ...
+521|Aplicado a algo em uma atualização futura
+522|Item de corpo para bífalo
+523|Item de patas para bífalo
+524|Item de cabeça para bífalo
+525|Item de chifres para bífalo
+526|Item de cauda para bífalo
+527|Item vestível para o corpo
+528|Item vestível para os pés
+529|Item vestível para as mãos
+530|Item vestível para as pernas
+531|Fundo do retrato de perfil
+532|Ícone de perfil
+533|Desbloqueia {survivor}
+534|Modifica a barba do Webber
+535|Modifica a barba do Wilson
+536|É agridoce ter Abigail tão perto e, ao mesmo tempo, tão longe.
+537|Nada diz \"hora de dormir\" como um monte de quadradinhos de tecido costurados em um quadrado maior de tecido \"azul pontilhado\".
+538|Para quando você quiser parecer majestoso e levemente confuso ao mesmo tempo.
+539|As patas ajudam a gaiola a manter a forma.
+540|Não se preocupe se esta camisa de pijama \"azul pontilhada\" ficar grande demais em você. Isso só a deixa mais fofa.
+541|Sim, ela é dourada e tem camadas, mas esta armadura não se esfarela à toa.
+542|Roupas de brincar para um menino-aranha movido a açúcar!
+543|A vida é curta, mas pelo menos o bolo é doce.
+544|Um pouco de doçura faz a sobrevivência valer a pena.
+545|Assado com o gengibre mais picante.
+546|Recém-saídas do forno da forja.
+547|Sapatos lindos de morango.
+548|Tem chiclete nestes sapatos.
+549|A cobertura amortece o golpe, não é só enfeite!
+550|Uma arma molenga com um impacto surpreendentemente firme.
+551|Dê um verdadeiro gelo neles!
+552|Proteção com punho de ferro para manter suas mãos macias como manteiga.
+553|Frutinhas colhidas a dedo para mãos que colhem frutinhas.
+554|Um guardião de goma contra a escuridão.
+555|Nenhum coral foi ferido na fabricação destas calças de soneca \"azul pontilhadas\".
+556|Corte, fatie e retalhe com esta espada estilosa!
+557|Este Baú de Trajes contém aparências para: Webber, Wendy, Wes, Wigfrid e WX-78.
+558|Este baú contém o Baú Confeitado e o Baú das Guloseimas.
+559|Este baú contém os seguintes itens de aparência para pertences: Capacete Cupcake, Taco de Presunto Gelatinoso, Lanterna Urso de Goma, Sabre Escama Sombria e Casquinha Espiral.
+560|Este Baú contém a personagem jogável Wanda: A Guardiã do Tempo, o conjunto de aparências Triunfante do Wilson, o conjunto de aparências Rosada da Willow, o conjunto de aparências Vitória Alada da Wigfrid, o conjunto de aparências Satélite Natural do Woodie, a Geladeira de Porcelana, a Pedrardente Encantada e o Conjunto Hora da Naninha.
+561|Este Baú contém o conjunto completo de itens de aparência Confeitado da Wigfrid.
+562|Este Baú contém o conjunto completo de itens de aparência Confeitado do Webber.
+563|Este Baú contém o conjunto completo de aparências Confeitado da Wendy.
+564|Este Baú contém o conjunto completo de itens de aparência Confeitado do Wes.
+565|Este Baú contém o conjunto completo de itens de aparência Confeitado de WX-78.
+566|Equipe este item para alterar o retrato de fundo de seu personagem.
+567|Defina seu ícone de perfil com uma Armadilha de Passarinhos Rastejante.
+568|A surra que eles vão levar não tem nada de doce!
+569|A Wigfrid tem camadas e mais camadas.
+570|Webber se esforça muito para não mastigar sua deliciosa barba de goma.
+571|Os doces deixam o Webber ainda mais doce!
+572|Wendy sabe que algumas coisas são doces demais para durar.
+573|A companhia do Wes é sempre um doce.
+574|WX-78 não quebra por ninguém.
+575|O Confeitado
+576|Chapéu de Alce/Ganso
+577|Armadilha de Passarinhos Rastejante
+578|Armadura de Croissant
+579|Macacão Papel de Bala
+580|Vestido Torta de Morango
+581|Traje de Palhaço Waffle
+582|Chassi de Pão de Gengibre
+583|Escarpes de Croissant
+584|Sapatilhas de Morango
+585|Botas de Chiclete
+586|Casquinha de Frutas Flamejante
+587|Capacete Cupcake
+588|Taco de Presunto Gelatinoso
+589|Taco de Presunto Congelado
+590|Manoplas de Crosta Dourada
+591|Pulseiras de Morango
+592|Casquinha de Sorvete Gelada
+593|Lanterna Urso de Goma
+594|Sabre Escama Sombria
+595|Baú Confeitado
+596|Baú Coleção do Confeiteiro
+597|Baú das Guloseimas
+598|Pacote de Iniciante 2027
+599|Baú Confeitado da Wigfrid
+600|Baú Confeitado do Webber
+601|Baú Confeitado da Wendy
+602|Baú Confeitado do Wes
+603|Baú Confeitado de WX-78
+604|Retrato de Armadilha de Passarinhos Rastejante
+605|Casquinha Espiral
+606|Barba de Goma
+607|\"Vou te reduzir a migalhas!\"
+608|\"Doce, doce, doce!\"
+609|\"Sem amargura, não pode haver doçura.\"
+610|\"VEM ME MORDER\"
+611|Coleção Banquete dos Achados
+612|Coleção Confeitaria
+613|Hailey Sato
+614|Geoácaros
+615|Gelatinojos
+616|Fantasmas
+617|Eventos de Flagelos Tintulares
+618|Ondas de Sombraclaras Mortais
+619|Máscaras do Vazio
+620|Ressecado
+621|Desconto do pacote ({discount}%)
+622|Coleção:
+623|Valor do conteúdo
+624|Mostrar todas as opções
+625|Maior desconto
+626|Menor preço
+627|Recentes
+628|Sobreviventes desbloqueáveis
+629|Item:
+630|Você já tem. Vale {spools} Carretéis.
+631|Você já tem. Não pode ser desfiado.
+632|{total_items} aparências
+633|Conteúdo
+634|Desconto promocional ({discount}%)
+635|Ordenar:
+636|Selecione um sobrevivente para ver os pacotes que o desbloqueiam.
+637|Sobrevivente:
+638|Desconto total ({discount}%)
+639|Este mundo foi jogado on-line pela última vez. Quer transformá-lo em um mundo off-line? Apenas jogadores em sua rede local poderão entrar.

@@ -1,0 +1,434 @@
+# chave|texto  -> tem prioridade sobre a tradução oficial e sobre t1/t2
+STRINGS.SKIN_NAMES.abigail_dessert|A Confeitada
+STRINGS.SKIN_NAMES.wendy_dessert|A Confeitada
+STRINGS.SKIN_NAMES.wathgrithr_dessert|A Confeitada
+STRINGS.UI.HUD.STALE|Passado
+STRINGS.CHARACTERS.WATHGRITHR.ANNOUNCE_EAT.STALE|Essa fera estava passada.
+STRINGS.VOIDCLOTH_SCYTHE_TALK.overtime.5|O que foisssss, {mortal}? Não foi feito pra issssso?
+STRINGS.CHARACTERS.WORMWOOD.DESCRIBE.BOAT_CANNON.GENERIC|Vazio
+STRINGS.CHARACTERS.WINONA.DESCRIBE.POMEGRANATE|Coma isso e vai ficar preso aqui pra sempre!
+STRINGS.CHARACTERS.WINONA.DESCRIBE.STEERINGWHEEL|Estou pronta para uma aventura no mar.
+STRINGS.CHARACTERS.WINONA.DESCRIBE.WALTER.REVIVER|Obrigada, garoto, você realmente entende muito de gentileza!
+STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ATTACH_BUFF_ATTACK|Minha nossa, sinto-me cheia de força e vigor!
+STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY|Me sinto tão agradavelmente seca!
+STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_WINTERS_FEAST_BUFF|Intrigante! Pareço estar cheia de \"alegria\".
+STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_EATING_NOT_FEASTING|Eu não conseguiria comer isso tudo sozinha!
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.POCKET_SCALE|Estou sempre preparada para pesar.
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.FESTIVEFISH|Não estou familiarizada com as origens desse prato.
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.MASHEDPOTATOES|Eu mesma não me importaria de dar uma mordida ou duas.
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.OCEANFISH_SMALL_5|Acho que não estou familiarizada com esse gênero...
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.TICOON.ABANDONED|Ele me deixou para procurar os gatinhos sozinha.
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.TROPHYSCALE_FISH.OWNER|Peso: {weight}\nCapturado por: {owner}\nOlha só! Parece que sou a vencedora!
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICEBERG.MELTED|De sólido perigoso a líquido inofensivo. Obrigada, calor.
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICEBERG_MELTED|De sólido perigoso a líquido inofensivo. Obrigada, calor.
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WURT.REVIVER|Ora, obrigada, querida.
+STRINGS.CHARACTERS.WANDA.DESCRIBE.MOSQUITOMERMSALVE|Não, obrigada.
+STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.PETALS|Obrigada, Froh, por este presente!
+STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.RATATOUILLE|Uma pilha de vegetais. Não, obrigada!
+STRINGS.CHARACTERS.WILLOW.DESCRIBE.SINGINGSHELL_OCTAVE5.GENERIC|Não. Não, obrigada.
+STRINGS.CHARACTERS.WURT.DESCRIBE.DRAGONCHILISALAD|Hmmm, obrigada, homem cozinheiro!
+STRINGS.CHARACTERS.WURT.DESCRIBE.PLAYER.REVIVER|Não precisava de ajuda! ... Mas obrigada, florp.
+STRINGS.UI.CONTROLSSCREEN.CONTROLS.14|Pausar
+STRINGS.UI.HUD.PAUSE|Pausar\n
+STRINGS.UI.CUSTOMIZATIONSCREEN.DELETE|Excluir
+STRINGS.UI.OPTIONS.GAMESHARE_DELETE_GUEST_DATA_CONFIRM|Excluir
+STRINGS.UI.MAINSCREEN.MULTIPLAYER|Multijogador
+STRINGS.UI.MAINSCREEN.MOTDBUTTON|Loja da Klei
+STRINGS.UI.MAINSCREEN.MOTDTITLE|Loja da Klei
+STRINGS.UI.ACHIEVEMENTS.LAVAARENA.CATEGORIES.wintime|Corridas contra o tempo
+STRINGS.NAMES.HERMITHOUSE_LAUNDRY_SHORTS|Ceroulas
+# revisao1.txt
+STRINGS.SKILLTREE.WALTER.WALTER_AMMO_LUNAR_DESC|O Fundador Enigmático recompensará sua curiosidade ensinando você a criar Projéteis de Puro Esplendor e de Casca de Sombraclara: os primeiros enfraquecem o alvo, os segundos são focados em dano.
+STRINGS.SKILLTREE.WALTER.WALTER_AMMO_SHADOW_DESC|A Rainha recompensará sua lealdade ensinando você a criar Nojentinhos e Projéteis de Puro Horror: os primeiros desaceleram o alvo, os segundos são focados em dano.
+STRINGS.SKILLTREE.WALTER.WALTER_CAMP_WOBYCOURIER_DESC|Envie a Woby até outro jogador ou para deixar itens em baús próximos a um local designado.
+STRINGS.SKILLTREE.WALTER.WALTER_WOBY_LUNAR_DESC|Após avançar, a Woby pode começar a correr imediatamente a uma velocidade +1. Quando a Woby está sob o luar na superfície ou em uma área de Iluminação, ela não gasta fome adicional ao correr ou avançar.
+STRINGS.SKILLTREE.WATHGRITHR.WATHGRITHR_ARSENAL_SHIELD_3_DESC|Depois de bloquear um ataque com o Rönd de Batalha, seu próximo ataque dentro de 5 segundos causará de +15 a +30 de dano, com base no dano bloqueado.
+STRINGS.SKILLTREE.WATHGRITHR.WATHGRITHR_BEEFALO_2_TITLE|Montaria Nobre II
+STRINGS.SKILLTREE.WENDY.WENDY_SHADOW_LOCK_2_DESC|Não tenha nenhuma outra lealdade.
+STRINGS.SKILLTREE.WENDY.WENDY_LUNAR_LOCK_2_DESC|Não tenha nenhuma outra lealdade.
+STRINGS.SKILLTREE.WENDY.WENDY_SMALLGHOST_3_TITLE|Busca dos Fantasminhas III
+STRINGS.SKILLTREE.WILLOW.WILLOW_BERNIEREGEN_2_DESC|A vida de Bernie regenera mais rapidamente.
+STRINGS.SKILLTREE.WILLOW.WILLOW_BERNIESPEED_1_DESC|A velocidade de movimento de Bernie é um pouco mais rápida.
+STRINGS.SKILLTREE.WILLOW.WILLOW_EMBERS_TITLE|Zeladora das Brasas
+STRINGS.SKILLTREE.WINONA.WINONA_CATAPULT_BOOST_TITLE|Saraivada
+STRINGS.SKILLTREE.WINONA.WINONA_CHARLIE_1_DESC|A Rainha compartilha um projeto de óculos encantados que revelam rastros ocultos de magia das sombras.\nSerá que ela quer que você a encontre?
+STRINGS.SKILLTREE.WOODIE.WOODIE_ALLEGIANCE_SHADOW_DESC|A Rainha recompensará sua lealdade mandando recuar as criaturas das sombras dela.\n(Mas somente quando você estiver transformado.)
+STRINGS.SKILLTREE.WORMWOOD.BLOOMING_TRAPBRAMBLE_DESC|Rearme as armadilhas de espinheiro próximas enquanto estiver em plena floração.
+STRINGS.SKILLTREE.WORMWOOD.LUNAR_MUTATIONS_1_DESC|Utilize suas raízes lunares para transformar cenouras em cenourratos.\nOs cenourratos criados buscarão os alimentos que encontrarem no chão.
+STRINGS.SKILLTREE.WORMWOOD.LUNAR_MUTATIONS_3_DESC|Utilize suas raízes lunares para transformar pitaias em saladamandras.\nAs saladamandras criadas atacarão tudo o que você atacar.\nTransformar o máximo de saladamandras concede a elas um reforço de vida.
+STRINGS.SKILLTREE.WORTOX.WORTOX_INCLINATION_METER_DESC|Conforme a quantidade de habilidades Simpático ou Endiabrado selecionadas, você tenderá a uma determinada inclinação. A escolha de uma afinidade pesa na balança, e a sua inclinação se manifestará mais cedo.
+STRINGS.SKILLTREE.WORTOX.WORTOX_PANFLUTE_PLAYING_DESC|De tempos em tempos, você é tomado por um ímpeto musical para tocar sua flauta. Ao sentir essa vontade, você pode tocar a Flauta de Pã uma vez sem que ela perca durabilidade.
+STRINGS.SKILLTREE.WURT.WURT_AMPHIBIAN_HEALING_2_DESC|Regenere saúde de forma mais eficaz quando estiver molhada. Também faz com que você se molhe lentamente ao pisar nos terrenos de pântano corrompidos ou transmutados.
+STRINGS.SKILLTREE.WURT.WURT_AMPHIBIAN_TEMPERATURE_DESC|Reduz muito o efeito da umidade sobre a temperatura corporal. Também reduz bastante a perda de umidade devido a fontes de calor.
+STRINGS.SKILLTREE.WURT.WURT_AMPHIBIAN_THICKSKIN_2_DESC|Use a umidade como proteção de forma mais eficaz. Também faz com que você se molhe lentamente ao pisar nos terrenos de pântano corrompidos ou transmutados.
+STRINGS.SKILLTREE.WX78.WX78_ALPHA_CIRCUIT_BUFFS_1_DESC|Os circuitos processadores ganham um novo efeito, além do efeito original. Os circuitos gastroganho são potencializados.
+STRINGS.SKILLTREE.WX78.WX78_ALPHA_CIRCUIT_BUFFS_2_DESC|Os circuitos enrijecedores, os circuitos processadores e o circuito jujubooster ganham um novo efeito, além do efeito original. Os circuitos gastroganho são potencializados.
+STRINGS.SKILLTREE.WX78.WX78_BETTER_UNPLUG_DESC|Permite desconectar qualquer circuito da pilha na barra, e os circuitos perdem só metade da durabilidade habitual ao serem desconectados.
+STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.SHADOWTHRALL_CENTIPEDE.HEAD|Uma fera sombria bicéfala. Que curioso.
+STRINGS.UI.LOADING_SCREEN_LORE_TIPS.TIP_THEM|\"Você não pode fugir Deles para sempre. Confie em mim, colega.\" -M
+STRINGS.UI.LOADING_SCREEN_LORE_TIPS.TIP_WEBBER|Era uma vez um menininho que foi engolido inteiro por uma enorme aranha faminta. Agora eles compartilham tudo: um corpo, uma mente e o nome Webber.
+STRINGS.UI.LOADING_SCREEN_LORE_TIPS.TIP_WILLOW|Nada traz mais conforto a Willow do que abraçar Bernie, seu fiel urso de pelúcia, e provocar um incendiozinho por diversão.
+STRINGS.UI.LOADING_SCREEN_LORE_TIPS.TIP_WILSON_UNI|Wilson escolheu o caminho de um Cientista Cavalheiro independente depois de descobrir que o ambiente acadêmico da universidade era sufocante demais para suas ambições. (A conta enorme que a universidade lhe enviou pelos reparos do laboratório de química não teve absolutamente nada a ver com isso.)
+STRINGS.UI.LOADING_SCREEN_SURVIVAL_TIPS.TIP_BERRYLURE|\"Da última vez que coloquei bagas no anzol, peguei mais peixes do que conseguia carregar, mas quando tentei hoje? Mal beliscaram a isca! Acho que o truque da baga só funciona com alguns deles.\" -W
+STRINGS.UI.LOADING_SCREEN_SURVIVAL_TIPS.TIP_BOTTLES|\"De tempos em tempos eu vejo algumas garrafas flutuando nas correntes do oceano, só um pouco longe demais da costa. De vez em quando fico tentado a construir um barco e pegar uma delas... tenho a sensação de que alguém está tentando enviar uma mensagem.\" -W
+STRINGS.UI.LOADING_SCREEN_SURVIVAL_TIPS.TIP_MERMHOUSE|\"Os Sereios são ferozmente territoriais e não tardam a defender seu lar. Embora eu honestamente não consiga imaginar mais alguém querendo morar naquelas cabanas acabadas...\" -M
+STRINGS.UI.LOADING_SCREEN_SURVIVAL_TIPS.TIP_MOONISLAND|\"Não pode ter sido imaginação minha. Tenho certeza de que acabei de ver um pedaço da lua se soltar e cair no oceano! Talvez meus compatriotas se juntem a mim na busca por ele...\" -W
+STRINGS.UI.LOADING_SCREEN_SURVIVAL_TIPS.TIP_MOONMUTATION|\"A lua desse mundo parece possuir algum poder estranho sobre as criaturas daqui. Ela as transforma...\" -W
+STRINGS.UI.LOADING_SCREEN_SURVIVAL_TIPS.TIP_SCIENCE_MACHINE|\"Eu me pego retornando cada vez mais frequentemente à minha magnífica máquina de ciência, me ocupando com protótipos de novas ferramentas que nos ajudem a sobreviver. Afinal, preciso fazer algo para continuar são neste lugar estranho...\" -W
+STRINGS.UI.LOADING_SCREEN_SURVIVAL_TIPS.TIP_TREEGUARD|\"Eu poderia jurar que vi uma das árvores se mexendo quando eu estava cortando lenha... deve ter sido só uma ilusão de ótica.\" -W
+STRINGS.UI.MVP_LOADING_WIDGET.LAVAARENA.DESCRIPTIONS.turtillusflips|Tartarroncas viradas
+STRINGS.UI.MVP_LOADING_WIDGET.LAVAARENA.TITLES.none|Participante!
+STRINGS.UI.MVP_LOADING_WIDGET.QUAGMIRE.TITLES.none|Participante!
+STRINGS.UI.MVP_LOADING_WIDGET.LAVAARENA.TITLES.stepcounter|Passo Acelerado
+STRINGS.UI.MVP_LOADING_WIDGET.QUAGMIRE.TITLES.stepcounter|Passo Acelerado
+STRINGS.UI.MVP_LOADING_WIDGET.QUAGMIRE.TITLES.buys|Negociante
+STRINGS.UI.MVP_LOADING_WIDGET.QUAGMIRE.TITLES.crops_picked|Colhedor
+STRINGS.UI.MVP_LOADING_WIDGET.QUAGMIRE.TITLES.logs2|Desmatador
+STRINGS.UI.MVP_LOADING_WIDGET.QUAGMIRE.TITLES.meals_saved|Salvador de Refeições
+STRINGS.UI.OPTIONS.TOOLTIPS.CONTROLS_CONSOLE|Confira qual comando realiza cada ação no jogo
+STRINGS.UI.OPTIONS.TOOLTIPS.SCREEN_FLASH_INTENSITY|Controle a intensidade dos clarões na tela durante explosões e raios.
+STRINGS.UI.OPTIONS.TOOLTIPS.VIBRATION|Faz o seu controle vibrar em momentos-chave do jogo.
+STRINGS.UI.WORLDGEN.NOUNS.19|cascos do Wortox...
+STRINGS.UI.WORLDGEN.NOUNS.2|páthos...
+STRINGS.UI.WORLDGEN.NOUNS.20|folhas do Wormwood...
+STRINGS.UI.WORLDGEN.NOUNS.21|especiarias do Warly...
+STRINGS.UI.WORLDGEN.NOUNS.3|pinheiros...
+STRINGS.UI.WORLDGEN.NOUNS.30|laços inquebráveis...
+STRINGS.UI.WORLDGEN.NOUNS.35|teoria dos jogos...
+STRINGS.UI.WORLDGEN.NOUNS.49|um fio de esperança...
+STRINGS.UI.WORLDGEN.NOUNS.52|consequências imprevistas...
+STRINGS.UI.WORLDGEN.VERBS.1|Domando
+STRINGS.UI.WORLDGEN.VERBS.19|Fazendo surgir
+STRINGS.UI.CONTROLSSCREEN.CONTROLS.45|Renderização de depuração
+STRINGS.UI.CONTROLSSCREEN.CONTROLS.54|Inv usar no cenário
+STRINGS.UI.CONTROLSSCREEN.CONTROLS.66|Comando de barra (/)
+STRINGS.UI.CONTROLSSCREEN.CONTROLS.89|Alternar travamento de alvo
+STRINGS.UI.CONTROLSSCREEN.INPUT_NAMES.10|Controle do Switch
+STRINGS.UI.CONTROLSSCREEN.INPUT_NAMES.8|Controle de PS5
+STRINGS.UI.MAINSCREEN.ADJUST_DISPLAY_HEADER|Ajustar área de exibição
+STRINGS.UI.MAINSCREEN.BAD_HASHES_BODY|Os arquivos de dados do jogo parecem estar corrompidos. Recomendamos executar a verificação de arquivos da sua plataforma.
+STRINGS.UI.MAINSCREEN.BROADCASTING|Transmissão
+STRINGS.UI.MAINSCREEN.DST_UPDATENAME|Lançamento
+STRINGS.UI.MAINSCREEN.ENTERPRODUCTKEY|Inserir chave
+STRINGS.UI.MAINSCREEN.NEWFREEPLAY|Sandbox
+STRINGS.UI.MAINSCREEN.FREEPLAY|Sandbox
+STRINGS.UI.MAINSCREEN.JOIN|Entrar por IP
+STRINGS.UI.MAINSCREEN.MODSBADLOAD|O jogo não foi iniciado corretamente da última vez. Isso provavelmente foi causado por um mod, por isso, todos os mods do cliente foram desabilitados.\n\nVocê pode tentar reabilitar os mods na tela de configurações de mods.
+STRINGS.UI.MAINSCREEN.MOTD|Confira os itens mais recentes na Loja da Klei!
+STRINGS.UI.MAINSCREEN.MOTD_SYNCING|Sincronizando notificações
+STRINGS.UI.MAINSCREEN.NEWFREEPLAYCUSTOM|Sandbox (personalizado)
+STRINGS.UI.MAINSCREEN.NO_INTERNET_CONNECTION_DESC|Não foi possível conectar-se à internet. Os personagens e mundos de jogos online estarão indisponíveis. Jogar offline?
+STRINGS.UI.MAINSCREEN.NO_PS_PLUS_MEMBERSHIP_DESC|Para jogar online é preciso ter uma assinatura ativa da PlayStation®Plus.\nOs personagens e mundos dos jogos online ficarão indisponíveis. Jogar offline?
+STRINGS.UI.MAINSCREEN.ONLINE_AGE_RESTRICTION_DESC|Você não atende ao requisito de idade para jogar online. Os personagens e mundos de jogos online estarão indisponíveis.
+STRINGS.UI.MAINSCREEN.ONLINE_UGC_RESTRICTION_DESC|O jogo online está desabilitado devido às configurações de controle dos pais da sua conta. Os personagens e mundos de jogos online estarão indisponíveis.
+STRINGS.UI.MAINSCREEN.PSN_OFFLINEMODEDESC|Não foi possível conectar-se à PlayStation™Network (manutenção programada ou problemas de conectividade). Os personagens e mundos de jogos online estarão indisponíveis. Jogar offline?
+STRINGS.UI.MAINSCREEN.SCRIPTERRORMODWARNING|Esse erro pode ter ocorrido devido a um mod que você habilitou!\nOs seguintes mods estão habilitados:\n
+STRINGS.UI.MAINSCREEN.STORE_DISABLE|Você precisa estar conectado para usar a Loja da Klei.
+STRINGS.UI.MAINSCREEN.TOOLTIP_MODS|Personalize seu jogo
+STRINGS.UI.MAINSCREEN.WEGAMEFFLINEMODEDESC|Não foi possível conectar-se ao WeGame (manutenção programada ou problemas de conectividade). Os personagens e mundos de jogos online estarão indisponíveis. Jogar offline?
+STRINGS.UI.MODSSCREEN.CLEANALL_BODY|Tem certeza que deseja eliminar seus dados locais da Oficina?\nEssa ação causará o download completo de todos os mods em que você está inscrito e redefinirá as configurações dos mods.
+STRINGS.UI.MODSSCREEN.CLIENTMODS|Mods do cliente
+STRINGS.UI.MODSSCREEN.TOOLTIP_SERVERMODS|Mods que afetam a jogabilidade e rodam no servidor do jogo
+STRINGS.UI.OPTIONS.AXISALIGNEDPLACEMENT_SIZE_WALL|Parede
+STRINGS.UI.OPTIONS.BLOOM|Brilho (bloom):
+STRINGS.UI.OPTIONS.COMMANDWHEEL|Movimento de menu social:
+STRINGS.UI.OPTIONS.CRAFTINGAUTOPAUSE|Pausa automática ao criar:
+STRINGS.UI.OPTIONS.CRAFTINGHINTALLRECIPES|Prévia de criação:
+STRINGS.UI.OPTIONS.CRAFTINGMENUBUFFEREDBUILDAUTOCLOSE|Fechar criação automaticamente:
+STRINGS.UI.OPTIONS.CRAFTINGMENUNUMPINPAGES|Páginas de receitas fixadas:
+STRINGS.UI.OPTIONS.CRAFTINGMENUSENSITIVITY|Sensibilidade da criação:
+STRINGS.UI.OPTIONS.CRAFTINGMENUSIZE|Tamanho do menu de criação:
+STRINGS.UI.OPTIONS.CURRENT_CONTROL_TEXT|Atual: %s
+STRINGS.UI.OPTIONS.DEFAULT_CONTROL_TEXT|Padrão: %s
+STRINGS.UI.OPTIONS.DISPLAY_AREA_BUTTON|Ajustar
+STRINGS.UI.OPTIONS.FAINT|Muito fraca
+STRINGS.UI.OPTIONS.INVERTCAMERAROTATION|Rotação da câmera:
+STRINGS.UI.OPTIONS.MAX|Máxima
+STRINGS.UI.OPTIONS.MOVEMENTPREDICTION|Compensação de lag:
+STRINGS.UI.OPTIONS.PREFER_INGAME_KEYBOARD_EVERYWHERE|Em todo lugar
+STRINGS.UI.OPTIONS.SCREEN_FLASH_INTENSITY_SWITCH|Modo Fotossensibilidade:
+STRINGS.UI.OPTIONS.STRONG|Forte
+STRINGS.UI.OPTIONS.TEXTURESTREAMING|Transmissão de textura:
+STRINGS.UI.OPTIONS.WEAK|Fraca
+STRINGS.UI.PAUSEMENU.QUITYES|Eu disse sair!
+STRINGS.UI.PAUSEMENU.SAVEANDQUITYES|Eu disse sair!
+STRINGS.UI.SERVERLISTINGSCREEN.PAUSED|Pausado
+STRINGS.UI.PAUSEMENU.TITLE|Pausado
+STRINGS.UI.PAUSEMENU.UNPAUSE_SERVER|Retomar servidor
+STRINGS.UI.CUSTOMIZATIONSCREEN.ANTLIONTRIBUTE|Tributo ao Leormigo
+STRINGS.UI.CUSTOMIZATIONSCREEN.ICON_TITLES.BRANCHING|Ramificações
+STRINGS.UI.CUSTOMIZATIONSCREEN.BRANCHING|Ramificações
+STRINGS.UI.CUSTOMIZATIONSCREEN.CHESS|Criaturas mecânicas
+STRINGS.UI.CUSTOMIZATIONSCREEN.GHOSTENABLED|Morte dos Sobreviventes
+STRINGS.UI.CUSTOMIZATIONSCREEN.LOOP|Loops
+STRINGS.UI.CUSTOMIZATIONSCREEN.ICON_TITLES.LOOP|Loops
+STRINGS.UI.CUSTOMIZATIONSCREEN.ICON_TITLES.PREFABSWAPS_START|Variedade Inicial de Recursos
+STRINGS.UI.CUSTOMIZATIONSCREEN.PREFABSWAPS_START|Variedade Inicial de Recursos
+STRINGS.UI.CUSTOMIZATIONSCREEN.INVALIDSEASONCOMBO_BODY|Você marcou todas as estações como \"Nenhum\".\nAtive pelo menos uma estação para continuar.
+STRINGS.UI.CUSTOMIZATIONSCREEN.LIGHTFLIER_FLOWER_REGROWTH|Flor de Lampinseto
+STRINGS.UI.CUSTOMIZATIONSCREEN.LOSECHANGESBODY|Aplicar uma nova predefinição e perder as alterações personalizadas?
+STRINGS.UI.CUSTOMIZATIONSCREEN.LUREPLANTS|Plantaolhos
+STRINGS.UI.CUSTOMIZATIONSCREEN.MOON_BERRYBUSH|Arbustos de Frutas Rochosas
+STRINGS.UI.CUSTOMIZATIONSCREEN.PREFABSWAPS|Mudança de recursos
+STRINGS.UI.CUSTOMIZATIONSCREEN.PRESETLEVELDESC.ENDLESS|Um sandbox infinito de Don't Starve.\nA ressurreição está sempre disponível na Poterna Ornamentada.
+STRINGS.UI.CUSTOMIZATIONSCREEN.PRESETLEVELDESC.RELAXED|Um estilo de jogo mais relaxado, com menos ameaças no mundo.\nOs sobreviventes não morrerão por fome, frio, superaquecimento ou pela escuridão.\nO dano aos sobreviventes é reduzido. A ressurreição está sempre disponível através da Poterna Ornamentada.
+STRINGS.UI.CUSTOMIZATIONSCREEN.PRESETLEVELDESC.TERRARIA|Don't Starve Together, com uma variação inspirada no Terraria.
+STRINGS.UI.CUSTOMIZATIONSCREEN.PRESETLEVELDESC.TERRARIA_CAVE|Don't Starve Together, com uma variação inspirada no Terraria... nas cavernas!
+STRINGS.UI.CUSTOMIZATIONSCREEN.WALRUS|Acampamentos de MacTusk
+STRINGS.UI.CUSTOMIZATIONSCREEN.WORMATTACKS|Ataques de vermes das cavernas
+STRINGS.UI.CUSTOMIZATIONSCREEN.WORMLIGHTS|Bagas cintilantes
+STRINGS.UI.CUSTOMIZATIONSCREEN.WORMS|Vermes das cavernas
+STRINGS.UI.SANDBOXMENU.WORLDSETTINGS_PORTALRESOURCES|Recursos Sobrenaturais do Portal
+STRINGS.UI.SERVERCREATIONSCREEN.CANCEL_TITLE|Salvar alterações?
+STRINGS.UI.SERVERCREATIONSCREEN.CLANADMIN|Admins automáticos do grupo:
+STRINGS.UI.SERVERCREATIONSCREEN.CLAN_OPEN|Aberto
+STRINGS.UI.ITEM_SCREEN.ENABLED_TOAST_TOOLTIP|Aberto
+STRINGS.UI.SERVERCREATIONSCREEN.INVALIDCLANSETTINGS_TITLE|ID de grupo inválido
+STRINGS.UI.SERVERCREATIONSCREEN.INVALIDPASSWORD_TITLE|Senha inválida
+STRINGS.UI.SERVERCREATIONSCREEN.NAME_DUPLICATE_SLOT|Nome do Mundo Duplicado:
+STRINGS.UI.SERVERCREATIONSCREEN.OPENSAVEFOLDER|Abrir Pasta do Mundo
+STRINGS.UI.SERVERCREATIONSCREEN.UGC_BLOCKED_DESCRIPTION_POSTFIX| - Meu Mundo\" com uma descrição em branco.
+# revisao2.txt
+STRINGS.ACTIONS.ACTIVATE.PLAY_WITH|Brincar com
+STRINGS.ACTIONS.APPRAISE|Avaliar
+STRINGS.ACTIONS.ATTUNE|Sintonizar
+STRINGS.ACTIONS.BAIT|Pôr isca
+STRINGS.ACTIONS.CASTAOE.BLOWDART_LAVA|Saraivada
+STRINGS.ACTIONS.DECORATESNOWMAN.STACK|Empilhar
+STRINGS.ACTIONS.DEPLOY.PORTABLE|Colocar
+STRINGS.UI.CRAFTING.RECIPEACTION.SOCKET|Encaixar
+STRINGS.ACTIONS.GIVE.SOCKET|Encaixar
+STRINGS.ACTIONS.HITCHUP|Atrelar a
+STRINGS.ACTIONS.MIGRATE|Viajar por
+STRINGS.UI.CRAFTING.RECIPEACTION.MADSCIENCE|Misturar
+STRINGS.ACTIONS.MIX|Misturar
+STRINGS.UI.CRAFTING.TABACTION.MADSCIENCE|Misturar
+STRINGS.UI.WARDROBESCREEN.SEARCH|Procurar
+STRINGS.UI.MODSSCREEN.SEARCH|Procurar
+STRINGS.ACTIONS.PICK.SEARCH|Procurar
+STRINGS.UI.SERVERCREATIONSCREEN.SEARCH|Procurar
+STRINGS.UI.SERVERLISTINGSCREEN.SEARCH|Procurar
+STRINGS.UI.CRAFTING_MENU.SEARCH|Procurar
+STRINGS.ACTIONS.PICK.UNSOCKET|Desencaixar
+STRINGS.ACTIONS.PLANTSOIL|Plantar
+STRINGS.UI.SERVERLISTINGSCREEN.REFRESH|Renovar
+STRINGS.ACTIONS.REPAIR.REFRESH|Renovar
+STRINGS.UI.MODSSCREEN.RESETDEFAULT|Rearmar
+STRINGS.ACTIONS.RESETMINE|Rearmar
+STRINGS.UI.PURCHASEPACKSCREEN.RESET_FILTERS|Rearmar
+STRINGS.UI.TRADESCREEN.RESET|Rearmar
+STRINGS.UI.BUILTINCOMMANDS.RESET.PRETTYNAME|Rearmar
+STRINGS.ACTIONS.STEER_BOAT|Pilotar
+STRINGS.ACTIONS.STOP_STEERING_BOAT|Parar de pilotar
+STRINGS.ACTIONS.TAPTREE.GENERIC|Extrair seiva
+STRINGS.ACTIONS.TAPTREE.UNTAP|Parar extração
+STRINGS.ACTIONS.TILL|Arar
+STRINGS.ACTIONS.TOGGLEWXSHIELDING.GENERIC|Ativar bloqueio
+STRINGS.ACTIONS.TOGGLEWXSHIELDING.TURNOFF|Desativar bloqueio
+STRINGS.ACTIONS.USESPELLBOOK.GHOSTTALK|Sussurrar
+STRINGS.UI.CHATINPUTSCREEN.HELP_WHISPER|Sussurrar
+STRINGS.UI.COMMANDWHEEL.WHISPER|Sussurrar
+STRINGS.ACTIONS.USESPELLBOOK.PYROKINESIS|Atiçar Brasas
+STRINGS.ACTIONS.USE_WEREFORM_SKILL.GOOSE|Decolar
+STRINGS.UI.BARTERSCREEN.CONFIRM_BUY_FMT|Use {doodad_count} Carretéis para tecer o item: {item_name}?\n\nVocê ficará com {doodad_net} Carretéis.\nOs Carretéis são usados para tecer curiosidades de raridade \"Tecido\".
+STRINGS.UI.BARTERSCREEN.CONFIRM_GRIND_FMT|Desfiar {item_name} em {doodad_count} Carretéis?\n\nVocê terá um total de {doodad_net} Carretéis.\nOs Carretéis são usados para tecer curiosidades de raridade \"Tecido\".
+STRINGS.UI.BARTER_QUEUE.UNRAVEL_DUPES_TITLE|Desmanchar aparências duplicadas?
+STRINGS.UI.BEARDSCREEN.BEARD_NAMES.3|Magnífica
+STRINGS.UI.BROADCASTING.BROADCASTINGENABLED|Transmissão habilitada
+STRINGS.UI.BUGREPORTSCREEN.DESCRIPTION_LABEL|Descreva seu problema.
+STRINGS.UI.BUILTINCOMMANDS.KICK.VOTENAMEFMT|Votação para expulsar %s
+STRINGS.UI.BUILTINCOMMANDS.REGENERATE.VOTENAMEFMT|Votação para gerar um novo mundo
+STRINGS.UI.BUILTINCOMMANDS.ROLLBACK.VOTENAMEFMT|Votação para reverter o servidor
+STRINGS.UI.COLLECTIONSCREEN.TOOLTIP_LOADERS|Selecione as telas de carregamento a serem exibidas entre os jogos
+STRINGS.UI.COLOUR.Teal|Verde-azulado
+STRINGS.UI.COOKBOOK.FOOD_EFFECTS_HOT_SANITY_REGEN|Aquece o corpo e a mente
+STRINGS.UI.COOKBOOK.TAB_TITLE_MOD_RECIPES|Receitas de Mods
+STRINGS.UI.CRAFTING.NEEDSYOTR|Disponível durante o Ano do Coelhosomem!
+STRINGS.UI.CRAFTING.PROTOTYPE|Prototipar
+STRINGS.UI.CRAFTING.RECIPEACTION.HERMITCRABSHOP|Trocar
+STRINGS.UI.CRAFTING.TABACTION.QUAGMIRE_TRADER_ELDER|Trocar
+STRINGS.UI.CRAFTING.TABACTION.RABBITKINGSHOP|Trocar
+STRINGS.UI.CRAFTING.RECIPEACTION.WANDERINGTRADERSHOP|Trocar
+STRINGS.UI.CRAFTING.TABACTION.WANDERINGTRADERSHOP|Trocar
+STRINGS.UI.CRAFTING.RECIPEACTION.RABBITKINGSHOP|Trocar
+STRINGS.UI.TRADESCREEN.TRADE|Trocar
+STRINGS.UI.CRAFTING_FILTERS.MODS|Itens de Mods
+STRINGS.UI.CRAFTING_FILTERS.PROTOTYPERS|Prototipadores e Estações
+STRINGS.UI.CRAFTING_FILTERS.RESTORATION|Cura
+STRINGS.TABS.RABBITKINGSHOP|Toca de Trocas
+STRINGS.UI.CRAFTING_STATION_FILTERS.RABBITKINGSHOP|Toca de Trocas
+STRINGS.UI.DATACOLLECTION_POPUP.BODY|Necessitamos coletar dados de usuário para fornecer serviços online. Jogadores que desabilitarem a coleta de dados só terão acesso ao jogo no modo offline.\n\nPara obter mais detalhes sobre nossa política de privacidade e sobre como usamos os dados que coletamos, consulte nossa política de privacidade oficial.
+STRINGS.UI.EMAILSCREEN.BIRTHDAYREASON|Precisamos saber sua data de nascimento para enviar atualizações adequadas à sua idade!\nNão se preocupe, não enviaremos spam nem venderemos suas informações.
+STRINGS.UI.EMAILSCREEN.INVALIDDATE|Precisamos saber sua data de nascimento para enviar atualizações adequadas à sua idade!
+STRINGS.UI.EMOTES.ANGRY|Irritado
+STRINGS.UI.EMOTES.CHEER|Comemorar
+STRINGS.UI.EMOTES.CHICKEN|Dança da galinha
+STRINGS.UI.EMOTES.SLEEPY|Sonolento
+STRINGS.UI.EMOTES.STEP|Passo de dança
+STRINGS.UI.EMOTES.WAVE|Acenar
+STRINGS.UI.FESTIVALEVENTSCREEN.MODS_POPUP_BODY|Cuidado!\nOs mods do cliente não são compatíveis com {event}.\nRecomendamos que você desabilite todos os mods.
+STRINGS.UI.FESTIVALEVENTSCREEN.OFFLINE_POPUP_TITLE_CONSOLE|Você está no modo off-line
+STRINGS.UI.FOOD_TYPES.WOOD|Madeira
+STRINGS.UI.GAMEMODES.ENDLESS_DESCRIPTION|Um sandbox infinito de Don't Starve.\n\n* Entre no mundo pela Poterna Ornamentada.\n* Transforme-se em um fantasma quando morrer (não há drenagem de sanidade).\n* A ressurreição está sempre disponível na Poterna Ornamentada.
+STRINGS.UI.GAMEMODES.SURVIVAL_DESCRIPTION|Nós sobrevivemos juntos, nós morremos juntos!\n\n* Sobreviva ao longo das estações e proteja-se do mundo.\n* Desvende segredos antigos ocultos nas sombras.\n* Cultive plantações, pesque, cace em busca de carne. O que quer que você faça, não morra de fome.
+STRINGS.UI.HELP.SCROLLBACK|Rolar para cima
+STRINGS.UI.HELP.SCROLLFWD|Rolar para baixo
+STRINGS.UI.HUD.CRITTER_TRAITS.COMBAT|Brigão
+STRINGS.UI.HUD.LAVAARENA_LOSE_BODY|Você fracassou no desafio do Mestre de Batalha Pugna.
+STRINGS.UI.HUD.STALE_WATER|Com sede
+STRINGS.UI.HUD.UNLOCK_TARGET|Destravar alvo
+STRINGS.UI.ITEM_SCREEN.NEW_SKIN|Você recebeu uma aparência para %s!
+STRINGS.UI.ITEM_SKIN_DEFAULTS.TITLE|Curiosidades para itens iniciais
+STRINGS.UI.LAVAARENA_COMMUNITY_UNLOCKS.UNLOCKED_DESC.LAVAARENA_ARMOR_HPEXTRAHEAVY|90% proteção, +100 saúde máxima,\nresistência a empurrões
+STRINGS.UI.LOBBYSCREEN.UNOWNED_CHARACTER_TITLE|Personagem não desbloqueado
+STRINGS.UI.LOBBYSCREEN.VISIT_SHOP|Visitar a Loja
+STRINGS.UI.NETWORKDISCONNECT.BODY.PLATFORM_MISMATCH|Este servidor é incompatível com sua versão. Tente outro.
+STRINGS.UI.NETWORKDISCONNECT.BODY.VERSION_MISMATCH_ARNBETA|O servidor está executando a versão beta de Um Novo Reino. Você precisa escolher participar do beta para jogar neste servidor.
+STRINGS.UI.NETWORKDISCONNECT.BODY.VERSION_MISMATCH_ROTBETA|O servidor está executando a versão beta de Retorno Deles. Você precisa escolher participar do beta para jogar neste servidor.
+STRINGS.UI.NETWORKDISCONNECT.TITLE.FORCE_DISCONNECTION|Desconexão forçada
+STRINGS.UI.NETWORKDISCONNECT.TITLE.ID_DST_USER_BANNED|Banido
+STRINGS.UI.NETWORKDISCONNECT.TITLE.ID_CONNECTION_BANNED|Banido
+STRINGS.UI.SKINSSCREEN.NOW_OFFLINE_TITLE|Conexão de rede perdida
+STRINGS.UI.NETWORKDISCONNECT.TITLE.ID_DST_NETWORK_CONNECTION_LOST|Conexão de rede perdida
+STRINGS.UI.NETWORKDISCONNECT.TITLE.ID_DST_SERVER_IS_CLAN_ONLY|Não é membro do clã do servidor
+STRINGS.UI.NOTIFICATION.LAUNCHING_SERVER|Iniciando servidor
+STRINGS.UI.NOTIFICATION.NEW_SKIN_ANNOUNCEMENT|%s conseguiu uma aparência nova: 
+STRINGS.UI.PLANTREGISTRY.FARMPLANTS.SEASONS|Estações
+STRINGS.UI.PLANTREGISTRY.PLANT_GROWTH_STAGES.BOLTING|Espigado
+STRINGS.UI.PLAYERSTATUSSCREEN.BANCONFIRM_BODY|Tem certeza que deseja expulsar e banir
+STRINGS.UI.PLAYERSTATUSSCREEN.MUTE|Silenciar
+STRINGS.UI.PLAYERSTATUSSCREEN.UNMUTE|Reativar som
+STRINGS.UI.PLAYERSTATUSSCREEN.VOTESQUELCHEDHOVER|No momento você está em espera por causa de votações fracassadas.
+STRINGS.UI.PLAYERSUMMARYSCREEN.ENCOUNTER_COUNT_FMT|Tempo jogando juntos: {time}
+STRINGS.UI.PLAYERSUMMARYSCREEN.LEVEL_ACHIEVED_FMT|Nível de {event_title} concluído:
+STRINGS.UI.POPUPDIALOG.BODY.SERVER_ERROR_BANNED_GAME|Ninguém poderá entrar no seu servidor até que o nome ou a descrição sejam alterados. A reincidência de violações ocasionará um banimento permanente.
+STRINGS.UI.POPUPDIALOG.BODY.SERVER_ERROR_BANNED_GAME_DESC|Ninguém poderá entrar no seu servidor até que a descrição seja alterada. A reincidência de violações ocasionará um banimento permanente.
+STRINGS.UI.POPUPDIALOG.BODY.SERVER_ERROR_BANNED_GAME_NAME|Ninguém poderá entrar no seu servidor até que o nome seja alterado. A reincidência de violações ocasionará um banimento permanente.
+STRINGS.UI.PREMIUM_ONLINE.NOT_REQUIRED_TEXT|As aparências e a Loja da Klei agora estão disponíveis para todos, sem a necessidade de uma assinatura %s.\n\n É preciso estar conectado a uma conta Klei para usar esses recursos.
+STRINGS.UI.PRESENCE.PLAY_TOGETHER_BODY|Você pode entrar em um servidor ou hospedar o seu próprio. Os convites serão enviados ao resto de seu grupo quando você estiver no jogo.
+STRINGS.UI.PRESENCE.SESSION_NOT_FOUND_BODY|A sessão em que você está tentando entrar não está mais disponível.
+STRINGS.UI.PURCHASEPACKSCREEN.EMPTY_AFTER_FILTER|No momento, não há baús à venda que correspondam aos seus critérios de filtro.
+STRINGS.UI.PURCHASEPACKSCREEN.FAILED_TO_LOAD|Desculpe!\nA Loja da Klei está fechada no momento.\nTente novamente mais tarde.
+STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_OVERLAY_REQUIRED_BODY_RAIL|Habilite seu navegador para comprar conjuntos de roupas.
+STRINGS.UI.RARITY.HeirloomClassy|Classudo (herança)
+STRINGS.UI.RARITY.HeirloomDistinguished|Distinto (herança)
+STRINGS.UI.RARITY.HeirloomElegant|Elegante (herança)
+STRINGS.UI.RARITY.HeirloomSpiffy|Chique (herança)
+STRINGS.UI.RARITY.Loyal|Leal
+STRINGS.UI.RARITY.Spiffy|Chique
+STRINGS.UI.RARITY.Timeless|Atemporal
+STRINGS.UI.REDEEMDIALOG.LEGALESE|O tempo de entrega pode variar devido a anomalias temporais do portal. O Wilson não se responsabiliza por danos emocionais causados pela espera. Os presentes podem causar exibicionismo, alegria inesperada e/ou experiências de jogo aprimoradas.
+STRINGS.UI.SERVERLISTINGSCREEN.CLIENT_MODS_DISABLED_BODY|Seus mods do cliente ficarão temporariamente desabilitados enquanto você joga neste servidor.
+STRINGS.UI.SERVERLISTINGSCREEN.CLIENT_MODS_DISABLED_TITLE|Mods do cliente desabilitados
+STRINGS.UI.SERVERLISTINGSCREEN.EARLY_SEASON_1|Início de 
+STRINGS.UI.SERVERLISTINGSCREEN.LATE_SEASON_1|Fim de 
+STRINGS.UI.SERVERLISTINGSCREEN.OFFLINE_DESC|Este é um mundo offline.\nMuitos detalhes continuam um mistério, mas parece que o pessoal está se divertindo.
+STRINGS.UI.TELEPORTNO|Ficar aqui.
+STRINGS.UI.TRADESCREEN.CROWKID_GAME.STEPS|Passos dados: 
+STRINGS.UI.TRADESCREEN.CROW_GAME.POWERUP_NAME.cane|Bengala
+STRINGS.UI.TRADESCREEN.MAGICSKIN_COLLECTOR_SPEECH.START_EMPTY.3|Saudações, mortal. Os baús encontrarão o caminho até você em suas viagens. Estarei aqui até lá.
+STRINGS.UI.TRADESCREEN.SKIN_COLLECTOR_SPEECH_CROW.START.4|Acabei de avistar demônios! E eles estão roubando todas as minhas embalagens de doces! Custei pra conseguir elas!
+STRINGS.UI.WORLDRESETDIALOG.TITLE_LATEJOIN|Dia %d: Todos os outros morreram. Salve-os!
+STRINGS.CHARACTER_DESCRIPTIONS.winona|*É uma construtora habilidosa\n*Escapa ilesa do primeiro golpe da escuridão\n*Inventa seus próprios dispositivos
+STRINGS.CHARACTER_DESCRIPTIONS.wurt|*Sente-se em casa no pântano \n*Tem grandes planos para o povo sereio \n*É vegetariana
+# revisao3.txt
+STRINGS.ACTIONS.JOUST|Investir
+STRINGS.UI.EMAILSCREEN.SIGNUPSUCCESSTITLE|Sucesso!
+STRINGS.UI.ITEM_SERVER.FAILED_IAP_RATE_LIMITED|Não é possível iniciar uma nova transação devido ao excesso de solicitações. Vá com calma e tente novamente mais tarde.
+STRINGS.UI.NETWORKDISCONNECT.BODY.DEFAULT|Você foi desconectado. Não sabemos bem por quê... Desculpe!
+STRINGS.UI.NOTIFICATION.DEFAULTVOTEFAILEDFMT|A %s falhou.
+STRINGS.UI.NOTIFICATION.DEFAULTVOTENAMEFMT|votação
+STRINGS.UI.NOTIFICATION.DEFAULTVOTEPASSEDFMT|A %s foi aprovada.
+STRINGS.UI.PURCHASEPACKSCREEN.FILTER_BUNDLE|Pacotes
+STRINGS.UI.PURCHASEPACKSCREEN.SALE_TXT|-{sale_percent}%\nPromoção!
+STRINGS.UI.SERVERLISTINGSCREEN.PAUSEDWARNING_BODY|Tem certeza que deseja entrar em um mundo pausado? Você não poderá jogar até o servidor ser retomado.
+STRINGS.UI.TRADESCREEN.KITCOON_GAME.ABANDONED_BODY|Infelizmente, {name} se sentiu sem atenção e saiu em busca do afeto, da comida e do lar mais organizado que acreditava merecer.
+STRINGS.UI.TRADESCREEN.MAGICSKIN_COLLECTOR_SPEECH.START.3|Saudações, mortal. Veio receber os presentes do reino das sombras? Basta abrir seus baús.
+STRINGS.UI.WXP_DETAILS.LAVA_UNIQUE_CHARACTERS|Bônus por não repetir personagens
+STRINGS.UI.WXP_DETAILS.LAB_UNIQUE_CHARACTERS|Bônus por não repetir personagens
+STRINGS.UI.WXP_DETAILS.UNIQUE_CHARACTERS|Bônus por não repetir personagens
+STRINGS.CHARACTER_DESCRIPTIONS.wanda|*Tem habilidades de gerenciamento de tempo excelentes \n*Tem a idade que sente ter \n*Corre constantemente contra o relógio
+STRINGS.CHARACTER_TITLES.wathgrithr|A Artista Performática
+STRINGS.CHARACTER_TITLES.waxwell|O Mestre das Marionetes
+STRINGS.CHARACTER_ABOUTME.wathgrithr|Seja lá quem Wigfrid foi antes de seu papel principal, isso se perdeu no tempo e no poder do método de atuação.
+STRINGS.CHARACTER_QUOTES.wormwood|\"Olá, amigo?\"
+STRINGS.NAME_DETAIL_EXTENTION.LAVAARENA_ARMOREXTRAHEAVY|90% proteção\n-15% velocidade de movimento\nResistência a empurrões
+STRINGS.NAME_DETAIL_EXTENTION.LAVAARENA_ARMOR_HPEXTRAHEAVY|90% proteção\n+100 saúde máxima\nResistência a empurrões
+STRINGS.NAME_DETAIL_EXTENTION.LAVAARENA_ARMOR_HPPETMASTERY|80% proteção\n+75 saúde máxima\nBônus de companheiro
+STRINGS.THANKS_POPUP.ROT2|Enviamos bons desejos\ne mariscos!
+STRINGS.THANKS_POPUP.TOT|Desejamos a você bons ventos e um mar tranquilo\nna Virada das Marés!
+STRINGS.RECIPE_DESC.ARMORDRAGONFLY|Uma armadura de temperamento inflamado.
+STRINGS.RECIPE_DESC.ARMORWOOD|Protege contra parte do dano.
+STRINGS.RECIPE_DESC.BATHBOMB|Flores, para fontes? Inovador.
+STRINGS.RECIPE_DESC.BATTLESONG_INSTANT_PANIC|Uma apresentação tão boa que assusta.
+STRINGS.RECIPE_DESC.BOAT_CANNON_KIT|Faz a concorrência voar para fora da água.
+STRINGS.RECIPE_DESC.BOOK_BEES|Aprenda o ABC da apicultura.
+STRINGS.RECIPE_DESC.BOOK_FIRE|Use estas técnicas simples para neutralizar qualquer situação incendiária.
+STRINGS.RECIPE_DESC.BOOK_HORTICULTURE_UPGRADED|Análise especializada sobre o cultivo avançado de plantações.
+STRINGS.RECIPE_DESC.BOOK_LIGHT|Uma leitura iluminadora.
+STRINGS.RECIPE_DESC.BUNDLEWRAP|Perfeito para empacotar suas coisas.
+STRINGS.RECIPE_DESC.CARNIVALGAME_GOLFGAME_KIT_EASY|Que venham os iniciantes!\nInclui quatro variações!
+STRINGS.RECIPE_DESC.CHESSPIECE_ANCHOR_BUILDER|Firme sua base com uma âncora de pedra.
+STRINGS.RECIPE_DESC.CHESSPIECE_CRABKING_SKETCH|Um esboço de escultura do Rei Caranguejo.
+STRINGS.RECIPE_DESC.CHESSPIECE_MOON_BUILDER|É uma estatueta de Selene!
+STRINGS.RECIPE_DESC.CHESSPIECE_PIPE_BUILDER|Coloque isto no seu torno e esculpa.
+STRINGS.RECIPE_DESC.CHESSPIECE_ROOK_BUILDER|A melhor coisa depois de um castelo de verdade.
+STRINGS.RECIPE_DESC.CLAW_GLOVE|Acaba com os obstáculos mais resistentes.
+STRINGS.RECIPE_DESC.DRAGONTAILHAT|A parte de trás de uma fantasia de fera.
+STRINGS.RECIPE_DESC.DUMBBELL_GEM|Dê polimento a cada faceta do seu treino.
+STRINGS.RECIPE_DESC.FISH_BOX|Mantém os peixes tão frescos quanto no dia em que foram pegos.
+STRINGS.RECIPE_DESC.GOLDENPICKAXE|Quebre pedras com muito estilo.
+STRINGS.RECIPE_DESC.HERMITCRAB_RELOCATION_KIT|Lar é onde a ermitã está... de mudança.
+STRINGS.RECIPE_DESC.LIGHTNING_ROD|Proteção contra raios.
+STRINGS.RECIPE_DESC.MASTUPGRADE_LAMP_ITEM|Um acessório luminoso para o mastro.
+STRINGS.RECIPE_DESC.MEATRACK|O mais seco dos cavaletes.
+STRINGS.RECIPE_DESC.MERM_TOOLSHED|Um sereio é tão bom quanto suas ferramentas.
+STRINGS.RECIPE_DESC.MERM_TOOLSHED_UPGRADED|Todo sereio que se preze usa as melhores ferramentas.
+STRINGS.RECIPE_DESC.MESSAGEBOTTLEEMPTY|Não são feitas apenas por ermitões!
+STRINGS.RECIPE_DESC.MOONROCKIDOL|Uma figura-chave.
+STRINGS.RECIPE_DESC.MOSQUITOFERTILIZER|Feito só com ingredientes naturais.
+STRINGS.RECIPE_DESC.MULTIPLAYER_PORTAL_MOONROCK_CONSTR_PLANS|O melhor dos planos.
+STRINGS.RECIPE_DESC.MUSHROOM_LIGHT|A adição perfeita para qualquer cantinho cogumeloso.
+STRINGS.RECIPE_DESC.MUTATOR_HEALER|Cheia de grãos, então só pode ser saudável!
+STRINGS.RECIPE_DESC.OCEANFISHINGBOBBER_CROW|A favorita dos pescadores mais exigentes.
+STRINGS.RECIPE_DESC.OCEANFISHINGBOBBER_CANARY|A favorita dos pescadores mais exigentes.
+STRINGS.RECIPE_DESC.OCEANFISHINGBOBBER_ROBIN|A favorita dos pescadores mais exigentes.
+STRINGS.RECIPE_DESC.OCEANFISHINGBOBBER_ROBIN_WINTER|A favorita dos pescadores mais exigentes.
+STRINGS.RECIPE_DESC.OCEANFISHINGBOBBER_OVAL|Uma versão mais elegante da boia clássica.
+STRINGS.RECIPE_DESC.OCEANFISHINGLURE_HERMIT_HEAVY|Fisgue o grandão!
+STRINGS.RECIPE_DESC.OCEANFISHINGLURE_SPOON_BLUE|Faça um lanchinho rápido à noite.
+STRINGS.RECIPE_DESC.OCEANFISHINGLURE_SPINNER_BLUE|Faça um lanchinho rápido à noite.
+STRINGS.RECIPE_DESC.OCEANFISHINGLURE_SPOON_GREEN|Pesque até o pôr do sol.
+STRINGS.RECIPE_DESC.ORANGEAMULET|Para quem não gosta de coletar itens.
+STRINGS.RECIPE_DESC.PIGGYBACK|Carrega bastante coisa, mas deixa você mais lento.
+STRINGS.RECIPE_DESC.PIGSHRINE|Faça oferendas ao Porco abastado.
+STRINGS.RECIPE_DESC.QUAGMIRE_FLOUR|Trigo moído.
+STRINGS.RECIPE_DESC.RUINSRELIC_BOWL|Uma tigela com aspecto envelhecido.
+STRINGS.RECIPE_DESC.RUINSRELIC_CHIPBOWL|Não molhe o petisco duas vezes.
+STRINGS.RECIPE_DESC.SECURITY_PULSE_CAGE|Prenda aquele Pulso de Segurança!
+STRINGS.RECIPE_DESC.SEWING_KIT|Conserte roupas desgastadas.
+STRINGS.RECIPE_DESC.SHADOWLUMBER_BUILDER|Guarda rancor das árvores.
+STRINGS.RECIPE_DESC.SLINGSHOTAMMO_POOP|Nojentas e boas para distrair.
+STRINGS.RECIPE_DESC.SPICE_CHILI|Flocos picantes e poderosos.
+STRINGS.RECIPE_DESC.STRAWHAT|Ajuda a ficar fresco e seco.
+STRINGS.RECIPE_DESC.TABLE_WINTERS_FEAST|Reúnam-se para o Banquete de Inverno.
+STRINGS.RECIPE_DESC.TRAP_BRAMBLE|Incomoda a todos, sem distinção.
+STRINGS.RECIPE_DESC.TURF_SHELLBEACH|Um pedaço de praia coberto de conchas.
+STRINGS.RECIPE_DESC.TURF_SHELLBEACH_BLUEPRINT|Um pedaço macio de areia coberto de conchas.
+STRINGS.RECIPE_DESC.WALL_DREADSTONE_ITEM|Cerque-se da decoração mais pavorosa.
+STRINGS.RECIPE_DESC.WALL_RUINS_ITEM|Essas paredes aguentam muita pancada.
+STRINGS.RECIPE_DESC.WATERBALLOON|Combate a incêndios em formato esferoide.
+STRINGS.RECIPE_DESC.WHIP|Distribua uns comentários construtivos.
+STRINGS.RECIPE_DESC.WINCH_BLUEPRINT|Para agarrar coisas no fundo do mar.
+STRINGS.RECIPE_DESC.WINONA_CATAPULT|Arremesse rochas grandes contra inimigos temíveis.
+STRINGS.RECIPE_DESC.WINTERCOOKING_TAMALES|Apimente sua ceia das festas.
+STRINGS.RECIPE_DESC.WINTER_ORNAMENT_BOSS_HERMITHOUSE|Uma lembrança para sua Árvore do Banquete de Inverno.
+STRINGS.RECIPE_DESC.WINTER_ORNAMENT_BOSS_PEARL|Uma lembrança para sua Árvore do Banquete de Inverno.
+STRINGS.RECIPE_DESC.WX78_SCANNER_ITEM|Nunca é demais ter um escaneamento de reserva.
+STRINGS.CHARACTERS.WOODIE.DESCRIBE.QUAGMIRE_RUBBLE_CHIMNEY|Não resta mais nada da lareira.
+STRINGS.CHARACTERS.WILLOW.DESCRIBE.BOOKSTATION.BURNT|O que queimou queimou, não tem por que ficar pensando muito nisso, né?
+STRINGS.SKIN_DESCRIPTIONS.wx78_gladiator|A transformação de WX numa máquina destruidora de orgânicos prova que todos os sonhos são possíveis, se você acreditar.
+STRINGS.SCRAPBOOK.SPECIALINFO.FEATHERFAN|Cada uso apagará incêndios, secará os sobreviventes e os resfriará em 50 graus, até o mínimo de 2,5 graus, em uma área.
+STRINGS.SCRAPBOOK.SPECIALINFO.MAST|Com esforço, pode ser rapidamente recolhido e desdobrado. Quando desdobrada, a vela aumenta em 2,5 a velocidade de avanço do barco.\n\nCada mastro colocado é 30% menos eficiente que o último.\n\nO timão pode ser usado para modificar a direção de avanço do mastro.
+STRINGS.UI.PLAYERSTATUSSCREEN.LAVAARENA_SERVER_MODE|{mode} - Rodada {num}
+STRINGS.SIGNS.MENU.PROMPT_BEEFALO|Dê um nome a este bífalo

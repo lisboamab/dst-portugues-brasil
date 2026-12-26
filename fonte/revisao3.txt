@@ -1,0 +1,91 @@
+196|Investir
+436|Transmissão habilitada
+812|Sucesso!
+1045|Não é possível iniciar uma nova transação devido ao excesso de solicitações. Vá com calma e tente novamente mais tarde.
+1159|Participante!
+1160|Passo Acelerado
+1169|Você foi desconectado. Não sabemos bem por quê... Desculpe!
+1276|A %s falhou.
+1277|votação
+1278|A %s foi aprovada.
+1457|Pacotes
+1483|-{sale_percent}%\nPromoção!
+1670|Este é um mundo offline.\nMuitos detalhes continuam um mistério, mas parece que o pessoal está se divertindo.
+1679|Pausado
+1680|Tem certeza que deseja entrar em um mundo pausado? Você não poderá jogar até o servidor ser retomado.
+1862|Infelizmente, {name} se sentiu sem atenção e saiu em busca do afeto, da comida e do lar mais organizado que acreditava merecer.
+1894|Saudações, mortal. Veio receber os presentes do reino das sombras? Basta abrir seus baús.
+2125|Bônus por não repetir personagens
+2172|*Tem habilidades de gerenciamento de tempo excelentes \n*Tem a idade que sente ter \n*Corre constantemente contra o relógio
+2195|A Artista Performática
+2196|O Mestre das Marionetes
+2217|Seja lá quem Wigfrid foi antes de seu papel principal, isso se perdeu no tempo e no poder do método de atuação.
+2247|\"Olá, amigo?\"
+2251|90% proteção\n-15% velocidade de movimento\nResistência a empurrões
+2259|90% proteção\n+100 saúde máxima\nResistência a empurrões
+2260|80% proteção\n+75 saúde máxima\nBônus de companheiro
+2280|Enviamos bons desejos\ne mariscos!
+2283|Desejamos a você bons ventos e um mar tranquilo\nna Virada das Marés!
+2296|Uma armadura de temperamento inflamado.
+2303|Protege contra parte do dano.
+2322|Flores, para fontes? Inovador.
+2328|Uma apresentação tão boa que assusta.
+2371|Faz a concorrência voar para fora da água.
+2383|Aprenda o ABC da apicultura.
+2386|Use estas técnicas simples para neutralizar qualquer situação incendiária.
+2390|Análise especializada sobre o cultivo avançado de plantações.
+2391|Uma leitura iluminadora.
+2404|Perfeito para empacotar suas coisas.
+2430|Que venham os iniciantes!\nInclui quatro variações!
+2473|Firme sua base com uma âncora de pedra.
+2495|Um esboço de escultura do Rei Caranguejo.
+2514|É uma estatueta de Selene!
+2519|Coloque isto no seu torno e esculpa.
+2521|A melhor coisa depois de um castelo de verdade.
+2542|Acaba com os obstáculos mais resistentes.
+2586|A parte de trás de uma fantasia de fera.
+2590|Dê polimento a cada faceta do seu treino.
+2618|Mantém os peixes tão frescos quanto no dia em que foram pegos.
+2647|Quebre pedras com muito estilo.
+2682|Lar é onde a ermitã está... de mudança.
+2709|Proteção contra raios.
+2720|Um acessório luminoso para o mastro.
+2725|O mais seco dos cavaletes.
+2734|Um sereio é tão bom quanto suas ferramentas.
+2735|Todo sereio que se preze usa as melhores ferramentas.
+2736|Não são feitas apenas por ermitões!
+2749|Uma figura-chave.
+2757|Feito só com ingredientes naturais.
+2760|O melhor dos planos.
+2763|A adição perfeita para qualquer cantinho cogumeloso.
+2766|Cheia de grãos, então só pode ser saudável!
+2784|A favorita dos pescadores mais exigentes.
+2787|Uma versão mais elegante da boia clássica.
+2789|Fisgue o grandão!
+2792|Faça um lanchinho rápido à noite.
+2795|Pesque até o pôr do sol.
+2801|Para quem não gosta de coletar itens.
+2812|Carrega bastante coisa, mas deixa você mais lento.
+2814|Faça oferendas ao Porco abastado.
+2851|Trigo moído.
+2890|Uma tigela com aspecto envelhecido.
+2892|Não molhe o petisco duas vezes.
+2910|Prenda aquele Pulso de Segurança!
+2913|Conserte roupas desgastadas.
+2918|Guarda rancor das árvores.
+2941|Nojentas e boas para distrair.
+2965|Flocos picantes e poderosos.
+2982|Ajuda a ficar fresco e seco.
+2989|Reúnam-se para o Banquete de Inverno.
+3033|Incomoda a todos, sem distinção.
+3080|Um pedaço de praia coberto de conchas.
+3081|Um pedaço macio de areia coberto de conchas.
+3104|Cerque-se da decoração mais pavorosa.
+3107|Essas paredes aguentam muita pancada.
+3115|Combate a incêndios em formato esferoide.
+3129|Distribua uns comentários construtivos.
+3131|Para agarrar coisas no fundo do mar.
+3134|Arremesse rochas grandes contra inimigos temíveis.
+3156|Apimente sua ceia das festas.
+3161|Uma lembrança para sua Árvore do Banquete de Inverno.
+3214|Nunca é demais ter um escaneamento de reserva.

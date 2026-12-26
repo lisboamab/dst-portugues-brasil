@@ -1,0 +1,320 @@
+0|Parar de decorar
+1|Esvaziar
+2|Acho que já está quase amanhecendo. Vou tentar mais cedo amanhã à noite.
+3|Este mapa não faz sentido.
+4|Aguento mais badaladas do que você!
+5|Sinto um friozinho nas mãos.
+6|Me deu vontade de patinar no gelo fino!
+7|Estou me aquecendo de novo.
+8|Não consigo chamar mais nenhum.
+9|Esses insetos não vêm para o subsolo.
+10|A vela está atraindo alguma coisa!
+11|Para mim, soa muito bem.
+12|Ainda ouço aquele tilintar nos meus ouvidos.
+13|Nada como uma bebida gelada no inverno.
+14|Acho que precisa de um pouco de gelo.
+15|Vou ficar um verdadeiro tubarão da moda!
+16|Não me importo de bancar o elfo de vez em quando.
+17|Hum, o caminho para um redemoinho gigante e perigoso.
+18|Estes sinos vão anunciar minha passagem... Peraí, não...
+19|Oi, zumbidinho!
+20|Você tinha que se intrometer, né? Que falta de tino...
+21|Não tenho muito ritmo.
+22|Que enfeite mais afinado.
+23|Era só a casca de um inseto barulhento.
+24|A vela não acende aqui embaixo.
+25|Esta vai ser uma noite inesquecível.
+26|Esta vela precisa de um pouco de alegria!
+27|Um belo atiçador!
+28|Está recheada!
+29|Fica ótima numa árvore!
+30|Laranja com doce? Fiquei bagaço de tanta vontade!
+31|Ahh, tarde demais! Vamos tentar mais cedo amanhã à noite!
+32|Acho que este mapa não vai levar a gente a lugar nenhum, Woby.
+33|Ainda bem que esse tilintar não te incomoda, Woby!
+34|Ha! Minhas mãos estão geladas!
+35|Tô doido pra ir pro gelo, Woby!
+36|Minhas mãos esquentaram de novo!
+37|Já temos insetos demais, Woby!
+38|Acho que os insetos sineiros não vêm pro subsolo.
+39|Ouviu isso, Woby?
+40|Parece que aguenta umas badaladas, e devolve algumas também!
+41|Ah, que pena que eles não tocam!
+42|É friozinho e alegria na mesma xícara!
+43|Essas pontas precisam de gelo!
+44|Que barbatanas geladas! Mandou bem, Walter!
+45|Acha que eu daria um bom elfo, Woby?
+46|Olha, Woby! Um redemoinho gigante mortal!
+47|Vamos tocar uma música, Woby?
+48|Valeu pela ajuda, amigo inseto!
+49|Parem de zumbir na nossa orelha! Heh.
+50|Toque para pedir apoio aéreo!
+51|Agora sim vai ter som de festa!
+52|É daqui que sai todo aquele tilintar, Woby!
+53|Ah, não! A vela não acende dentro de uma caverna!
+54|Oooh, hoje à noite a gente vai se divertir!
+55|Ahh, esta vela precisa de um pouco de alegria!
+56|Temos que tomar muito cuidado com a ponta!
+57|Essa meia tá recheada!
+58|Oba, uma meia pra árvore!
+59|Nada de chocolate pra você, Woby!
+60|Preciso me lembrar de começar mais cedo amanhã à noite.
+61|Este mapa está todo embaralhado.
+62|Francamente, você mereceu.
+63|Minhas mãos estão frias, mas não é desagradável.
+64|Eu me lembro de patinar quando criança. Que curioso querer fazer isso de novo.
+65|O calor voltou às minhas mãos.
+66|Já tenho insetos mais do que suficientes.
+67|Parece que os insetos sineiros não descem até aqui.
+68|Ah, sim, eu sei o que isso significa.
+69|Suponho que seja um traje da estação.
+70|Nunca vou me esquecer daquele tilintar.
+71|Uma bebida gelada bem na hora do inverno.
+72|Ah, sim, precisa de um pouco de gelo.
+73|Aerodinâmicas e afiadas, essas barbatanas foram feitas para a velocidade.
+74|Festivo e estranhamente charmoso.
+75|Ah, sim, o redemoinho gigante.
+76|Eu não me importaria de acordar com esse som.
+77|Hum, parece bem amigável.
+78|Ah, vai zumbir em outro lugar.
+79|Esses insetos sineiros são pontuais.
+80|Um enfeite que veio na hora certa.
+81|Já deu sua última badalada.
+82|Bem, isso não vai acender aqui embaixo.
+83|Esta noite será inesquecível.
+84|Devo ter me esquecido da alegria.
+85|Nunca se sabe quando será preciso dar uma boa cutucada.
+86|Isso me traz lembranças até que agradáveis.
+87|É puramente decorativa?
+88|Não sei como, mas funciona.
+89|Tarde demais! Começarei mais cedo amanhã à noite!
+90|Estas direções não fazem sentido!
+91|Receio que você tenha feito isso consigo mesmo!
+92|Minhas mãos estão congelantes!
+93|Está um dia adorável para patinar no gelo!
+94|Ufa, minhas mãos descongelaram!
+95|Acabou o estoque de insetos!
+96|Os insetos sineiros não gostam das cavernas.
+97|Que tilintar é esse?
+98|Não vão me deixar entrar na cozinha com isto!
+99|Ainda bem que não tem sinos!
+100|Uma bela bebida geladinha!
+101|Está faltando a cobertura de gelo!
+102|Le fin du fin!
+103|Adorável!
+104|Minha nossa! Um redemoinho gigante mortal!
+105|Vai dar um ótimo sino para chamar pro jantar!
+106|Salut, mon ami bruyant!
+107|Praga!
+108|Toque para pedir atendimento!
+109|Mal sabia eu que seria a última vez que decoraria a árvore da Maman.
+110|Não sobrou nada além da casca barulhenta.
+111|Ah, esta vela se recusa a acender aqui embaixo.
+112|Perfeita para uma noite festiva à luz de velas!
+113|Precisa de uma pitada de alegria!
+114|Quem será que cuida da lareira da Maman?
+115|Ah, que beleza! Está recheada até a borda!
+116|Uma guarnição festiva para a árvore?
+117|Isto é genialidade e loucura em forma de confeito!
+118|É tarde demais esta noite! Começarei mais cedo na próxima!
+119|Este mapa maldito há de me desviar do caminho.
+120|Minha armadura fará teus ouvidos zunirem!
+121|Sinto o sopro de Ymir em minhas mãos.
+122|Anseio por deslizar sobre o campo de batalha congelado!
+123|O sopro de Ymir deixou minhas mãos.
+124|Nenhum outro virá.
+125|Os ruidosos não ousam se aventurar aqui embaixo!
+126|O que quer que se aproxime anuncia a própria chegada!
+127|Agora serei a praga do campo de batalha!
+128|Os ruidosos...
+129|Uma guerreira toma sua bebida gelada!
+130|É o gelo que lhe concede seu poder!
+131|Foi moldado à semelhança de um guerreiro das águas frias!
+132|Um gorro élfico para celebrar o Yule!
+133|Rumo ao redemoinho mortal navegarei!
+134|{note}... Há de anunciar a chegada de uma grande guerreira!
+135|Há de anunciar a chegada de uma grande guerreira!
+136|Outrora inimigo, agora amigo!
+137|Tu não extinguirás minha chama festiva!
+138|Agora tocarei os sinos da guerra!
+139|Nada é mais festivo do que decorar com os restos de meus inimigos.
+140|Os restos barulhentos de uma praga sem alegria!
+141|Ai de mim, a chama não atende ao meu chamado aqui!
+142|Na escuridão, montarei guarda sobre tua chama!
+143|Somente a alegria há de te dar o sopro da vida.
+144|Ferro em brasa para a mão desta guerreira!
+145|Uma meia de Yule farta!
+146|Uma meia de Yule para a árvore de Yule!
+147|União abominável!
+148|Maldição! Começarei mais cedo amanhã à noite.
+149|Tenho a impressão de que esse redemoinho não existe.
+150|Ha! Você teve o que merecia!
+151|Sinto um frio nos dedos...
+152|Sinto uma magia estranha e uma vontade inexplicável de... patinar?
+153|Aquele frio passou.
+154|Já há insetos demais!
+155|Os insetos sineiros não entram no subsolo. Covardes.
+156|Ai, ai, o que foi agora?
+157|É melhor que não me acertem um tapa por acidente... ou de propósito.
+158|Que irritante.
+159|Ao menos poderei compartilhar o frio.
+160|Pelo visto, precisa de gelo. Magia de tubarão... bah.
+161|Não é exatamente o meu estilo, não é?
+162|Bonitinho, mas de um jeito irritante.
+163|Aí está o tal redemoinho gigante.
+164|O Wilson disse O QUÊ?! Hah!
+165|Agora você está do meu lado?
+166|Bah! Que inseto mais desmancha-prazeres!
+167|Digam olá aos meus amiguinhos barulhentos!
+168|Um tanto nojento, se quer saber.
+169|Que praga ele era!
+170|É claro que não acende aqui embaixo!
+171|Esta chama azarada amaldiçoou a noite.
+172|Suponho que lhe falte alegria. Que clichê.
+173|Isto deve dar uma boa cutucada!
+174|Vamos ver o que vou tirar daí...
+175|Melhor numa árvore do que no meu pé.
+176|Odeio admitir que gosto disto.
+177|Buuuu! A gente tem que começar mais cedo amanhã à noite.
+178|A gente não consegue seguir este mapa!
+179|Não foi culpa nossa!
+180|Brrr... nossas mãos estão frias!
+181|A gente pode ir patinar agora, por favooooor?!
+182|Nossas mãos estão quentinhas de novo!
+183|Ahh, acabaram os insetos.
+184|Coitadinhos dos insetos sineiros, têm medo de descer aqui.
+185|Oooooh! Alguma coisa tá vindo!
+186|Heh! A gente pode fingir que é comida de aranha!
+187|Zum-zum, zum-zum, zuuuuuum!
+188|A gemada da mamãe era a mais gostosa de todas.
+189|A gente quer pontinhas geladas!
+190|Barbatanas geladas!
+191|A gente pode ser um bom elfo!
+192|Agora a gente pode achar o redemoinho gigante! Uhuuul!
+193|Ele faz tlim-tlim!
+194|Ahhh, a gente é amigo!
+195|Heh! Seu inseto levado!
+196|A gente pode levar pra cantar de porta em porta?
+197|A gente ama esse som!
+198|Então era isso que fazia todo aquele barulho!
+199|Ahh, a gente não consegue acender a vela aqui embaixo.
+200|Esta vai ser a noite mais divertida de todas!
+201|A gente pode alegrar ela!
+202|Mamãe nunca me deixava brincar perto da lareira.
+203|A gente adora surpresas!
+204|Fica bem bonita numa árvore!
+205|Laranja?
+206|Que pena. Vamos começar mais cedo amanhã à noite.
+207|Este mapa não ajuda em nada.
+208|É o carma.
+209|Sinto a geada na ponta dos dedos.
+210|Vamos patinar, Abigail?
+211|Minhas mãos estão quentes de novo, ao contrário do meu coração.
+212|Não virão mais.
+213|Parece que os insetos sineiros não entram nas cavernas.
+214|Acho esse tilintar bastante inquietante.
+215|Na verdade, é até bonitinha.
+216|As últimas notas deles foram lindas.
+217|Não é mais frio do que o que sinto por dentro.
+218|Essas pontas ficariam melhores com gelo.
+219|Que bom que não é feito de tubarão de verdade.
+220|Que bobinho encantador. A Abi ia adorar.
+221|Hum, um redemoinho gigante e mortal... Que convidativo.
+222|Faz um som adorável.
+223|Você não é tão ruim, afinal.
+224|Faça o seu pior. A vida já apagou a minha chama.
+225|Esses insetos se mostraram bastante leais.
+226|Que descanse em paz... e em silêncio.
+227|Que apropriado. A vela não acende aqui embaixo.
+228|Esta vai ser uma noite e tanto, Abigail.
+229|A mim também falta a alegria que faz alguém brilhar tanto.
+230|Lembra quando o papai deixava a gente acender o fogo, Abi?
+231|Vamos ver o que tem dentro, Abi?
+232|Esta meia não precisa de um par.
+233|Nunca pensei que fosse gostar dessa combinação.
+234|Infelizmente, não há tempo suficiente esta noite. Devo começar mais cedo amanhã.
+235|Hum, este mapa é totalmente inútil.
+236|Esta armadura revida com uma ressonância bastante desagradável.
+237|Ah, sim, minhas mãos estão imbuídas de um frio transmissível.
+238|Um encantamento curioso está em ação, acompanhado de uma súbita compulsão por patinar.
+239|Hum. O frio passou.
+240|Receio que não virão mais insetos.
+241|O inseto sineiro é uma espécie que habita a superfície.
+242|O que quer que esteja tilintando parece bastante atraído pela nossa vela.
+243|Aproveita as propriedades protetoras e ressonantes de uma praga sazonal.
+244|Essas criaturinhas barulhentas se mostraram aliadas confiáveis.
+245|Uma mistura devidamente equilibrada de alegria e geada!
+246|É preciso repor o gelo para que o gorro funcione.
+247|Curiosamente, este gorro não contém nenhum tubarão.
+248|É evidente que há algum encantamento neste gorro élfico.
+249|Um mapa detalhando a rota para um redemoinho gigante e perigoso.
+250|Saúda quem passa com um tilintar encantador.
+251|Estes insetos foram domesticados.
+252|Ele está tentando apagar a chama da vela!
+253|Estes sinos convocam os insetos em seu auxílio.
+254|Um deleite sonoro para a minha estação favorita!
+255|Esta placa biometálica produz os tons ressonantes característicos do inseto.
+256|As condições aqui embaixo são inadequadas para acender esta vela.
+257|Esta vela presidirá nossas festividades noturnas.
+258|Falta a esta vela uma certa alegria.
+259|Espero que as crianças não fiquem balançando isto por aí!
+260|Uma surpresa não é necessariamente uma boa surpresa...
+261|Uma decoração adorável para uma árvore de solstício de inverno.
+262|É quase emocionante demais para mim... quase.
+263|Blé. Tarde demais. Tenho que começar mais cedo amanhã à noite.
+264|Mapa idiota, não faz sentido nenhum.
+265|Ha! Bem feito!
+266|Brrr... Tô ficando com frio.
+267|Tô com uma vontade esquisita de patinar. Eca.
+268|Ah, bem melhor.
+269|Ahh, acabou.
+270|Esses insetos idiotas não vêm pro subsolo.
+271|Que diabos é isso?
+272|Quem eu vou importunar?
+273|Bando de estraga-prazeres... que nem eu!
+274|Eu preferia algo quente.
+275|Pontas sem gelo? Eca.
+276|Tem um cheirinho de peixe.
+277|Então é assim que se chega no redemoinho gigante mortal.
+278|Hah! Típico do Wilson!
+279|Até que você é legal.
+280|Nem se atreva!
+281|Que venham os meus insetos!
+282|Tudo que está na árvore pode virar lenha.
+283|A parte mais irritante do inseto.
+284|Ah, droga! Não acende aqui embaixo.
+285|Tenho que manter ela acesa a noite toda!
+286|Pra mim, as chamas vêm antes da alegria, mas tudo bem.
+287|Gostei disto. Gostei muito.
+288|Hum. Melhor ver se tem coisa boa dentro antes de queimar.
+289|Tá vazia. Acho que vou tacar fogo.
+290|Espero que isso seja chocolate mesmo.
+291|Droga, não dá mais tempo esta noite. Tenho que começar mais cedo amanhã.
+292|Este mapa não faz o menor sentido.
+293|Ha! Não gostou, né?
+294|Tô gelada, meu bem!
+295|Eu bem que daria uma volta no gelo!
+296|Tô me aquecendo de novo.
+297|Acho que meu estoque de insetos acabou!
+298|Esses insetos zumbidores não descem até aqui.
+299|Tem coisa vindo aí!
+300|Agora posso parecer um insetão!
+301|Já cansei do seu zumbido.
+302|Ora, se não é o inverno numa xícara!
+303|Essas pontas precisam de gelo!
+304|Parece bem aerodinâmico.
+305|Gorro bonitinho, ainda que meio bobo.
+306|Aí está o redemoinho gigante mortal.
+307|Ahh, que som mais doce.
+308|É, você é gente boa.
+309|Sai daqui, seu estraga-festa!
+310|Agora tenho meus próprios sinos de inseto.
+311|Que coisa linda. E o som também é bem bonito.
+312|Já vai tarde, seu cabeça de sino!
+313|Bem, esta droga de vela não serve pra muita coisa aqui embaixo.
+314|Esta vai ser uma noite bem festiva!
+315|Que vela triste. Que tal a gente alegrar ela?
+316|Alguém pode furar o olho com isso!
+317|Espero que seja algo legal!
+318|Uma pra árvore.
+319|Combinação interessante.

@@ -1,0 +1,140 @@
+54|O Fundador Enigmático recompensará sua curiosidade ensinando você a criar Projéteis de Puro Esplendor e de Casca de Sombraclara: os primeiros enfraquecem o alvo, os segundos são focados em dano.
+57|A Rainha recompensará sua lealdade ensinando você a criar Nojentinhos e Projéteis de Puro Horror: os primeiros desaceleram o alvo, os segundos são focados em dano.
+73|Envie a Woby até outro jogador ou para deixar itens em baús próximos a um local designado.
+96|Após avançar, a Woby pode começar a correr imediatamente a uma velocidade +1. Quando a Woby está sob o luar na superfície ou em uma área de Iluminação, ela não gasta fome adicional ao correr ou avançar.
+123|Depois de bloquear um ataque com o Rönd de Batalha, seu próximo ataque dentro de 5 segundos causará de +15 a +30 de dano, com base no dano bloqueado.
+138|Montaria Nobre II
+179|Não tenha nenhuma outra lealdade.
+208|Busca dos Fantasminhas III
+231|A vida de Bernie regenera mais rapidamente.
+237|A velocidade de movimento de Bernie é um pouco mais rápida.
+252|Zeladora das Brasas
+332|Saraivada
+341|A Rainha compartilha um projeto de óculos encantados que revelam rastros ocultos de magia das sombras.\nSerá que ela quer que você a encontre?
+428|A Rainha recompensará sua lealdade mandando recuar as criaturas das sombras dela.\n(Mas somente quando você estiver transformado.)
+498|Rearme as armadilhas de espinheiro próximas enquanto estiver em plena floração.
+514|Utilize suas raízes lunares para transformar cenouras em cenourratos.\nOs cenourratos criados buscarão os alimentos que encontrarem no chão.
+518|Utilize suas raízes lunares para transformar pitaias em saladamandras.\nAs saladamandras criadas atacarão tudo o que você atacar.\nTransformar o máximo de saladamandras concede a elas um reforço de vida.
+542|Conforme a quantidade de habilidades Simpático ou Endiabrado selecionadas, você tenderá a uma determinada inclinação. A escolha de uma afinidade pesa na balança, e a sua inclinação se manifestará mais cedo.
+568|De tempos em tempos, você é tomado por um ímpeto musical para tocar sua flauta. Ao sentir essa vontade, você pode tocar a Flauta de Pã uma vez sem que ela perca durabilidade.
+602|Regenere saúde de forma mais eficaz quando estiver molhada. Também faz com que você se molhe lentamente ao pisar nos terrenos de pântano corrompidos ou transmutados.
+608|Reduz muito o efeito da umidade sobre a temperatura corporal. Também reduz bastante a perda de umidade devido a fontes de calor.
+612|Use a umidade como proteção de forma mais eficaz. Também faz com que você se molhe lentamente ao pisar nos terrenos de pântano corrompidos ou transmutados.
+660|Os circuitos processadores ganham um novo efeito, além do efeito original. Os circuitos gastroganho são potencializados.
+662|Os circuitos enrijecedores, os circuitos processadores e o circuito jujubooster ganham um novo efeito, além do efeito original. Os circuitos gastroganho são potencializados.
+670|Permite desconectar qualquer circuito da pilha na barra, e os circuitos perdem só metade da durabilidade habitual ao serem desconectados.
+734|Uma fera sombria bicéfala. Que curioso.
+780|\"Você não pode fugir Deles para sempre. Confie em mim, colega.\" -M
+784|Era uma vez um menininho que foi engolido inteiro por uma enorme aranha faminta. Agora eles compartilham tudo: um corpo, uma mente e o nome Webber.
+787|Nada traz mais conforto a Willow do que abraçar Bernie, seu fiel urso de pelúcia, e provocar um incendiozinho por diversão.
+788|Wilson escolheu o caminho de um Cientista Cavalheiro independente depois de descobrir que o ambiente acadêmico da universidade era sufocante demais para suas ambições. (A conta enorme que a universidade lhe enviou pelos reparos do laboratório de química não teve absolutamente nada a ver com isso.)
+791|\"Da última vez que coloquei bagas no anzol, peguei mais peixes do que conseguia carregar, mas quando tentei hoje? Mal beliscaram a isca! Acho que o truque da baga só funciona com alguns deles.\" -W
+792|\"De tempos em tempos eu vejo algumas garrafas flutuando nas correntes do oceano, só um pouco longe demais da costa. De vez em quando fico tentado a construir um barco e pegar uma delas... tenho a sensação de que alguém está tentando enviar uma mensagem.\" -W
+803|\"Os Sereios são ferozmente territoriais e não tardam a defender seu lar. Embora eu honestamente não consiga imaginar mais alguém querendo morar naquelas cabanas acabadas...\" -M
+804|\"Não pode ter sido imaginação minha. Tenho certeza de que acabei de ver um pedaço da lua se soltar e cair no oceano! Talvez meus compatriotas se juntem a mim na busca por ele...\" -W
+805|\"A lua desse mundo parece possuir algum poder estranho sobre as criaturas daqui. Ela as transforma...\" -W
+814|\"Eu me pego retornando cada vez mais frequentemente à minha magnífica máquina de ciência, me ocupando com protótipos de novas ferramentas que nos ajudem a sobreviver. Afinal, preciso fazer algo para continuar são neste lugar estranho...\" -W
+815|\"Eu poderia jurar que vi uma das árvores se mexendo quando eu estava cortando lenha... deve ter sido só uma ilusão de ótica.\" -W
+837|Tartarroncas viradas
+852|Participante!
+856|Passo Acelerado
+873|Negociante
+875|Colhedor
+881|Desmatador
+886|Salvador de Refeições
+908|Confira qual comando realiza cada ação no jogo
+986|Controle a intensidade dos clarões na tela durante explosões e raios.
+997|Faz o seu controle vibrar em momentos-chave do jogo.
+1012|cascos do Wortox...
+1013|páthos...
+1014|folhas do Wormwood...
+1015|especiarias do Warly...
+1024|pinheiros...
+1025|laços inquebráveis...
+1030|teoria dos jogos...
+1045|um fio de esperança...
+1049|consequências imprevistas...
+1055|Domando
+1065|Fazendo surgir
+1125|Renderização de depuração
+1135|Inv usar no cenário
+1148|Comando de barra (/)
+1172|Alternar travamento de alvo
+1182|Controle do Switch
+1193|Controle de PS5
+1235|Ajustar área de exibição
+1243|Os arquivos de dados do jogo parecem estar corrompidos. Recomendamos executar a verificação de arquivos da sua plataforma.
+1248|Transmissão
+1267|Lançamento
+1277|Inserir chave
+1290|Sandbox
+1327|Entrar por IP
+1346|O jogo não foi iniciado corretamente da última vez. Isso provavelmente foi causado por um mod, por isso, todos os mods do cliente foram desabilitados.\n\nVocê pode tentar reabilitar os mods na tela de configurações de mods.
+1350|Confira os itens mais recentes na Loja da Klei!
+1357|Sincronizando notificações
+1364|Sandbox (personalizado)
+1385|Não foi possível conectar-se à internet. Os personagens e mundos de jogos online estarão indisponíveis. Jogar offline?
+1387|Para jogar online é preciso ter uma assinatura ativa da PlayStation®Plus.\nOs personagens e mundos dos jogos online ficarão indisponíveis. Jogar offline?
+1392|Você não atende ao requisito de idade para jogar online. Os personagens e mundos de jogos online estarão indisponíveis.
+1394|O jogo online está desabilitado devido às configurações de controle dos pais da sua conta. Os personagens e mundos de jogos online estarão indisponíveis.
+1404|Não foi possível conectar-se à PlayStation™Network (manutenção programada ou problemas de conectividade). Os personagens e mundos de jogos online estarão indisponíveis. Jogar offline?
+1414|Esse erro pode ter ocorrido devido a um mod que você habilitou!\nOs seguintes mods estão habilitados:\n
+1427|Você precisa estar conectado para usar a Loja da Klei.
+1441|Personalize seu jogo
+1461|Não foi possível conectar-se ao WeGame (manutenção programada ou problemas de conectividade). Os personagens e mundos de jogos online estarão indisponíveis. Jogar offline?
+1469|Tem certeza que deseja eliminar seus dados locais da Oficina?\nEssa ação causará o download completo de todos os mods em que você está inscrito e redefinirá as configurações dos mods.
+1471|Mods do cliente
+1526|Mods que afetam a jogabilidade e rodam no servidor do jogo
+1557|Parede
+1562|Brilho (bloom):
+1568|Movimento de menu social:
+1574|Pausa automática ao criar:
+1575|Prévia de criação:
+1576|Fechar criação automaticamente:
+1577|Páginas de receitas fixadas:
+1578|Sensibilidade da criação:
+1579|Tamanho do menu de criação:
+1582|Atual: %s
+1586|Padrão: %s
+1590|Ajustar
+1597|Muito fraca
+1621|Rotação da câmera:
+1635|Máxima
+1657|Compensação de lag:
+1669|Em todo lugar
+1687|Modo Fotossensibilidade:
+1694|Forte
+1696|Transmissão de textura:
+1704|Fraca
+1726|Eu disse sair!
+1734|Pausado
+1735|Retomar servidor
+1740|Tributo ao Leormigo
+1762|Ramificações
+1776|Criaturas mecânicas
+1819|Morte dos Sobreviventes
+1833|Loops
+1834|Variedade Inicial de Recursos
+1843|Você marcou todas as estações como \"Nenhum\".\nAtive pelo menos uma estação para continuar.
+1854|Flor de Lampinseto
+1862|Aplicar uma nova predefinição e perder as alterações personalizadas?
+1865|Plantaolhos
+1883|Arbustos de Frutas Rochosas
+1931|Mudança de recursos
+1947|Um sandbox infinito de Don't Starve.\nA ressurreição está sempre disponível na Poterna Ornamentada.
+1951|Um estilo de jogo mais relaxado, com menos ameaças no mundo.\nOs sobreviventes não morrerão por fome, frio, superaquecimento ou pela escuridão.\nO dano aos sobreviventes é reduzido. A ressurreição está sempre disponível através da Poterna Ornamentada.
+1952|Don't Starve Together, com uma variação inspirada no Terraria.
+1953|Don't Starve Together, com uma variação inspirada no Terraria... nas cavernas!
+2040|Acampamentos de MacTusk
+2051|Ataques de vermes das cavernas
+2053|Bagas cintilantes
+2054|Vermes das cavernas
+2165|Recursos Sobrenaturais do Portal
+2170|Salvar alterações?
+2175|Admins automáticos do grupo:
+2179|Aberto
+2208|ID de grupo inválido
+2214|Senha inválida
+2225|Nome do Mundo Duplicado:
+2247|Abrir Pasta do Mundo
+2278| - Meu Mundo\" com uma descrição em branco.

@@ -1,0 +1,118 @@
+18|Brincar com
+37|Avaliar
+46|Sintonizar
+47|Pôr isca
+71|Saraivada
+124|Empilhar
+134|Colocar
+180|Encaixar
+193|Atrelar a
+213|Viajar por
+215|Misturar
+243|Procurar
+244|Desencaixar
+248|Plantar
+264|Renovar
+269|Rearmar
+305|Pilotar
+319|Parar de pilotar
+326|Extrair seiva
+327|Parar extração
+334|Arar
+337|Ativar bloqueio
+338|Desativar bloqueio
+362|Sussurrar
+363|Atiçar Brasas
+368|Decolar
+400|Use {doodad_count} Carretéis para tecer o item: {item_name}?\n\nVocê ficará com {doodad_net} Carretéis.\nOs Carretéis são usados para tecer curiosidades de raridade \"Tecido\".
+403|Desfiar {item_name} em {doodad_count} Carretéis?\n\nVocê terá um total de {doodad_net} Carretéis.\nOs Carretéis são usados para tecer curiosidades de raridade \"Tecido\".
+417|Desmanchar aparências duplicadas?
+423|Magnífica
+436|Transmissão habilitada
+457|Descreva seu problema.
+482|Votação para expulsar %s
+489|Votação para gerar um novo mundo
+499|Votação para reverter o servidor
+532|Selecione as telas de carregamento a serem exibidas entre os jogos
+547|Verde-azulado
+599|Aquece o corpo e a mente
+628|Receitas de Mods
+700|Disponível durante o Ano do Coelhosomem!
+703|Prototipar
+708|Trocar
+728|Itens de Mods
+729|Prototipadores e Estações
+732|Cura
+766|Toca de Trocas
+782|Necessitamos coletar dados de usuário para fornecer serviços online. Jogadores que desabilitarem a coleta de dados só terão acesso ao jogo no modo offline.\n\nPara obter mais detalhes sobre nossa política de privacidade e sobre como usamos os dados que coletamos, consulte nossa política de privacidade oficial.
+800|Precisamos saber sua data de nascimento para enviar atualizações adequadas à sua idade!\nNão se preocupe, não enviaremos spam nem venderemos suas informações.
+802|Precisamos saber sua data de nascimento para enviar atualizações adequadas à sua idade!
+817|Irritado
+821|Comemorar
+822|Dança da galinha
+839|Sonolento
+842|Passo de dança
+846|Acenar
+874|Cuidado!\nOs mods do cliente não são compatíveis com {event}.\nRecomendamos que você desabilite todos os mods.
+884|Você está no modo off-line
+905|Madeira
+908|Um sandbox infinito de Don't Starve.\n\n* Entre no mundo pela Poterna Ornamentada.\n* Transforme-se em um fantasma quando morrer (não há drenagem de sanidade).\n* A ressurreição está sempre disponível na Poterna Ornamentada.
+911|Nós sobrevivemos juntos, nós morremos juntos!\n\n* Sobreviva ao longo das estações e proteja-se do mundo.\n* Desvende segredos antigos ocultos nas sombras.\n* Cultive plantações, pesque, cace em busca de carne. O que quer que você faça, não morra de fome.
+945|Rolar para cima
+946|Rolar para baixo
+962|Brigão
+980|Você fracassou no desafio do Mestre de Batalha Pugna.
+1009|Com sede
+1024|Destravar alvo
+1034|Você recebeu uma aparência para %s!
+1048|Curiosidades para itens iniciais
+1074|90% proteção, +100 saúde máxima,\nresistência a empurrões
+1119|Personagem não desbloqueado
+1120|Visitar a Loja
+1208|Este servidor é incompatível com sua versão. Tente outro.
+1217|O servidor está executando a versão beta de Um Novo Reino. Você precisa escolher participar do beta para jogar neste servidor.
+1221|O servidor está executando a versão beta de Retorno Deles. Você precisa escolher participar do beta para jogar neste servidor.
+1229|Desconexão forçada
+1232|Banido
+1242|Conexão de rede perdida
+1245|Não é membro do clã do servidor
+1285|Iniciando servidor
+1290|%s conseguiu uma aparência nova: 
+1320|Estações
+1333|Espigado
+1353|Tem certeza que deseja expulsar e banir
+1361|Silenciar
+1370|Reativar som
+1378|No momento você está em espera por causa de votações fracassadas.
+1381|Tempo jogando juntos: {time}
+1391|Nível de {event_title} concluído:
+1418|Ninguém poderá entrar no seu servidor até que o nome ou a descrição sejam alterados. A reincidência de violações ocasionará um banimento permanente.
+1419|Ninguém poderá entrar no seu servidor até que a descrição seja alterada. A reincidência de violações ocasionará um banimento permanente.
+1420|Ninguém poderá entrar no seu servidor até que o nome seja alterado. A reincidência de violações ocasionará um banimento permanente.
+1432|As aparências e a Loja da Klei agora estão disponíveis para todos, sem a necessidade de uma assinatura %s.\n\n É preciso estar conectado a uma conta Klei para usar esses recursos.
+1436|Você pode entrar em um servidor ou hospedar o seu próprio. Os convites serão enviados ao resto de seu grupo quando você estiver no jogo.
+1438|A sessão em que você está tentando entrar não está mais disponível.
+1450|No momento, não há baús à venda que correspondam aos seus critérios de filtro.
+1456|Desculpe!\nA Loja da Klei está fechada no momento.\nTente novamente mais tarde.
+1475|Habilite seu navegador para comprar conjuntos de roupas.
+1509|Classudo (herança)
+1510|Distinto (herança)
+1511|Elegante (herança)
+1512|Chique (herança)
+1514|Leal
+1518|Chique
+1519|Atemporal
+1548|O tempo de entrega pode variar devido a anomalias temporais do portal. O Wilson não se responsabiliza por danos emocionais causados pela espera. Os presentes podem causar exibicionismo, alegria inesperada e/ou experiências de jogo aprimoradas.
+1604|Seus mods do cliente ficarão temporariamente desabilitados enquanto você joga neste servidor.
+1605|Mods do cliente desabilitados
+1616|Início de 
+1643|Fim de 
+1670|Este é um mundo offline.\nMuitos detalhes continuam um mistério, mas parece que o pessoal está se divertindo.
+1826|Ficar aqui.
+1841|Passos dados: 
+1849|Bengala
+1897|Saudações, mortal. Os baús encontrarão o caminho até você em suas viagens. Estarei aqui até lá.
+1984|Acabei de avistar demônios! E eles estão roubando todas as minhas embalagens de doces! Custei pra conseguir elas!
+2091|Dia %d: Todos os outros morreram. Salve-os!
+2182|*É uma construtora habilidosa\n*Escapa ilesa do primeiro golpe da escuridão\n*Inventa seus próprios dispositivos
+2190|*Sente-se em casa no pântano \n*Tem grandes planos para o povo sereio \n*É vegetariana

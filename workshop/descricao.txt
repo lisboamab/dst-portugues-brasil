@@ -1,0 +1,26 @@
+[h1]Português do Brasil (PT-BR)[/h1]
+Jogue Don't Starve Together em português do Brasil.
+
+O jogo já traz uma tradução oficial da Klei, mas ela não aparece no menu de idiomas da Steam. Este mod ativa essa tradução e melhora o resultado.
+
+[h2]O que ele faz[/h2]
+[list]
+[*]Ativa a tradução oficial que já está na sua instalação do jogo
+[*]Traduz 685 textos que ainda estavam em inglês
+[*]Corrige 427 textos da tradução oficial: árvores de habilidades, menus, configurações, dicas de carregamento, ações, receitas e mais
+[*]Traduz as falas dos personagens e os anúncios de morte quando o servidor está em inglês
+[/list]
+
+[h2]Como usar[/h2]
+Inscreva-se, ative em [b]Mods > Mods do Cliente[/b] e reinicie o jogo. Só você precisa do mod: ele não precisa estar instalado no servidor.
+Desative outros mods de tradução para português antes de usar.
+
+[h2]Opções[/h2]
+[list]
+[*][b]Traduzir falas do servidor:[/b] desligue se quiser ver as falas no idioma do servidor.
+[*][b]Criar servidores em português:[/b] os mundos que você criar usam português. Desligue se joga com amigos de outros países.
+[/list]
+
+Achou um erro de tradução? Conte nos comentários, de preferência com uma captura de tela.
+
+[i]Mod feito por fã, sem vínculo com a Klei. Os textos oficiais pertencem à Klei e não são redistribuídos: são lidos da sua instalação do jogo.[/i]

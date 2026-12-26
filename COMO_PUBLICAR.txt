@@ -1,0 +1,19 @@
+1. TESTAR NO JOGO
+   Copie a pasta "portugues-brasil" para:
+   C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\
+   Abra o jogo, vá em Mods > Mods do Cliente, desative "Traducao Portugues (BR)"
+   (o antigo), ative "Português do Brasil (PT-BR)" e aplique.
+
+2. INSTALAR O PUBLICADOR
+   Na biblioteca da Steam, mostre "Ferramentas" e instale "Don't Starve Mod Tools".
+
+3. PUBLICAR
+   Abra o Mod Tools, escolha o Mod Uploader, selecione Don't Starve Together,
+   adicione a pasta "portugues-brasil" e publique.
+   Descrição: workshop\descricao.txt     Imagem: workshop\preview.png
+   Os nomes dos botões podem variar conforme a versão da ferramenta.
+
+4. ATUALIZAR DEPOIS
+   Aumente "version" no modinfo.lua antes de cada novo envio.
+   Correções: edite fonte\correcoes.txt e rode, com os .po e .pot do jogo extraídos de scripts.zip:
+   python3 fonte/gerar_po.py fonte strings.pot portuguese_br.po
