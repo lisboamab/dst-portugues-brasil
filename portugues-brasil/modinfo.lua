@@ -1,8 +1,23 @@
-name = "Português do Brasil (PT-BR) - Tradução Completa"
-version = "1.0.1"
+-- O Mod Uploader estraga acentos: ele recebe a versão sem acentos.
+-- O jogo define "locale" e recebe a versão correta, logo abaixo.
+name = "Portugues do Brasil (PT-BR) - Traducao Completa"
+version = "1.0.2"
 author = "lisboamab"
 
 description = [[
+Deixa o Don't Starve Together inteiro em portugues do Brasil.
+
+- Ativa a traducao oficial da Klei, que ja vem no jogo mas nao aparece no menu da Steam
+- Completa os textos que ainda estavam em ingles
+- Corrige erros da traducao oficial
+- Traduz as falas dos personagens em servidores em ingles
+
+Mod de cliente: so voce precisa dele.
+]]
+
+if locale ~= nil then
+    name = "Português do Brasil (PT-BR) - Tradução Completa"
+    description = [[
 Deixa o Don't Starve Together inteiro em português do Brasil.
 
 - Ativa a tradução oficial da Klei, que já vem no jogo mas não aparece no menu da Steam
@@ -12,6 +27,7 @@ Deixa o Don't Starve Together inteiro em português do Brasil.
 
 Mod de cliente: só você precisa dele.
 ]]
+end
 
 forumthread = ""
 api_version = 10
