@@ -7,7 +7,7 @@ O jogo já traz uma tradução oficial da Klei, mas ela não aparece no menu de 
 [list]
 [*]Ativa a tradução oficial que já está na sua instalação do jogo
 [*]Traduz 685 textos que ainda estavam em inglês
-[*]Corrige 427 textos da tradução oficial: árvores de habilidades, menus, configurações, dicas de carregamento, ações, receitas e mais
+[*]Corrige 456 textos da tradução oficial: árvores de habilidades, menus, configurações, dicas de carregamento, ações, receitas e mais
 [*]Traduz as falas dos personagens e os anúncios de morte quando o servidor está em inglês
 [/list]
 

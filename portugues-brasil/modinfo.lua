@@ -1,5 +1,5 @@
 name = "Português do Brasil (PT-BR) - Tradução Completa"
-version = "1.0.0"
+version = "1.0.1"
 author = "lisboamab"
 
 description = [[

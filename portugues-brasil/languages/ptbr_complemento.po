@@ -2906,6 +2906,36 @@ msgctxt "STRINGS.CHARACTER_ABOUTME.wathgrithr"
 msgid "Whoever Wigfrid was before her titular role has been lost to time, and the power of method acting."
 msgstr "Seja lá quem Wigfrid foi antes de seu papel principal, isso se perdeu no tempo e no poder do método de atuação."
 
+#. STRINGS.CHARACTER_BIOS.walter.3.desc
+msgctxt "STRINGS.CHARACTER_BIOS.walter.3.desc"
+msgid "The only thing that could ever rival Walter's love for the great outdoors was his fascination with monsters and mystery. Nothing captured his interest more than a spooky story heard over the radio or a local legend about an elusive cryptid.\nIt was that pursuit of the unknown that eventually led him to the Constant. While searching for a man who Walter believed would have answers to his questions about a mysterious creature rumored to live in the woods, he instead came upon an abandoned cabin. The owner seemed to have left hastily, leaving all their belongings behind... including an odd radio that miraculously still seemed to be working. With curiosity getting the better of him he investigated the radio further, springing a trap that had lain dormant for years...\nNow finding himself trapped in the Constant, Walter has befriended another lost soul - a scruffy dog named Woby. Though much about her remains a mystery, Walter has vowed to one day return her to her rightful home (after all, returning lost dogs is the Pinetree Pioneer thing to do)."
+msgstr "A única coisa que poderia rivalizar com o amor de Walter pelas atividades ao ar livre era seu fascínio por monstros e mistérios. Nada captura seu interesse mais do que uma história assustadora anunciada pelo rádio, ou uma lenda local sobre uma cripta indescritível.\nFoi essa busca pelo desconhecido que, eventualmente, o levou À Constante. Enquanto procurava por um homem que Walter acreditava ter respostas para suas perguntas sobre uma criatura misteriosa que supostamente vivia na floresta, ele encontrou uma cabana abandonada. O proprietário parecia ter saído às pressas, deixando todos os seus pertences para trás... incluindo um rádio estranho que milagrosamente ainda parecia estar funcionando. Subjugado por sua curiosidade, ele investigou o rádio mais atentamente, ativando uma armadilha que havia permanecido adormecida por anos...\nAgora, encontrando-se preso na Constante, Walter formou uma amizade com outra alma perdida, uma cachorra desgrenhada chamada Woby. Embora muito sobre ela permaneça um mistério, Walter prometeu um dia devolvê-la ao seu verdadeiro lar (afinal, devolver cães perdidos é algo que os Pioneiros dos Pinheiros fazem)."
+
+#. STRINGS.CHARACTER_BIOS.walter.3.title
+msgctxt "STRINGS.CHARACTER_BIOS.walter.3.title"
+msgid "Constant Companion"
+msgstr "Companheiro da Constante"
+
+#. STRINGS.CHARACTER_BIOS.wanda.3.desc
+msgctxt "STRINGS.CHARACTER_BIOS.wanda.3.desc"
+msgid "An enigmatic woman of... well, fluctuating age, Wanda was torn from the world she knew after accidentally creating a fracture in time and space, pulling her from her own timeline into the land of the Constant. Though she avoids divulging many details of her past with the other Survivors, she seems to have an odd familiarity with them, as though she's run into them before... or perhaps, later?"
+msgstr "Wanda é uma mulher enigmática de... bom, idade flutuante. Ela foi arrancada do mundo que conhecia depois de criar acidentalmente uma fratura no espaço-tempo, que a tirou da sua linha do tempo, levando-a para a terra da Constante. Embora ela evite revelar detalhes do seu passado com os outros sobreviventes, ela parece ter uma estranha familiaridade com eles, como se já os tivesse encontrado antes... ou quem sabe depois?"
+
+#. STRINGS.CHARACTER_BIOS.waxwell.3.desc
+msgctxt "STRINGS.CHARACTER_BIOS.waxwell.3.desc"
+msgid "The former king of the Nightmare Throne and an egomaniac to boot, Maxwell (who earned his name from his former stage persona \"The Amazing Maxwell\") was once the naive and unimposing \"William Carter\", a penniless man from London who dreamt of being a world-renowned magician. When fate put William in possession of the Codex Umbra, he felt true power for the first time in his life. Casting off his old, meek ways and fully embracing his new persona as a charismatic master of dark magic, Maxwell achieved fame and success, but still found himself hungering for more. As he delved deeper and deeper into his magical tome, immersing himself in its secrets, the dark knowledge within addled his mind and clouded his heart. In his final performance, Maxwell lost control of the shadow magic he'd used so brazenly and both he and his stage assistant Charlie were pulled into the Constant. There he would remain for what seemed like an eternity, tethered to the Nightmare Throne and compelled to ensnare more victims in the Constant's trap.\nHe is still baffled by the thought that someone he tricked into the Constant could find it in their heart to set him free... well, baffled and annoyed really. He never liked owing a favor."
+msgstr "O ex-rei do Trono do Pesadelo, ainda por cima egomaníaco. Maxwell (que ganhou seu nome em suas antigas performances no palco como \"O Incrível Maxwell\") já foi o ingênuo e pouco imponente \"William Carter\", um homem pobre de Londres que sonhava em ser um mágico de renome mundial. Quando o destino colocou William em posse do Codex Umbra, ele sentiu o verdadeiro poder pela primeira vez em sua vida. Abandonando seus mansos modos antigos e abraçando completamente sua nova persona como um carismático mestre da magia negra, Maxwell alcançou a fama e o sucesso, mas ainda sentia desejo por mais. Enquanto ele mergulhava cada vez mais fundo em seu tomo mágico, emergindo em seus segredos, o conhecimento sombrio lá contido confundiu sua mente e obscureceu seu coração. Em sua apresentação final, Maxwell perdeu o controle da magia sombria que ele usara tão descaradamente, e ele e seu assistente de palco Charlie foram puxados para A Constante. Lá, ele permaneceu pelo que pareceu uma eternidade, preso ao Trono do Pesadelo e obrigado a apreender mais vítimas na armadilha da Constante.\nEle ainda está desconcertado com o fato de que alguém que ele forçou a entrar na Constante teve bondade o bastante em seu coração para libertá-lo... Bem, desconcertado e irritado, na verdade. Ele nunca gostou de ficar devendo favores."
+
+#. STRINGS.CHARACTER_BIOS.wes.3.desc
+msgctxt "STRINGS.CHARACTER_BIOS.wes.3.desc"
+msgid "Despite a life plagued by terrible luck, Wes has never been one to utter so much as a word of complaint. Rather than dwell on his own troubles, he has instead dedicated his life to making others smile... even if it's at his own expense.\nHis journey to the Constant itself was nothing if not a tragic comedy of errors. After a series of snowballing missteps, Wes found himself accidentally taking the place of a stranger caught in the grip of a shadowy portal bound for the Constant. His unexpected arrival infuriated the Nightmare King, who quickly exacted his vengeance on the poor mime for interfering with his plans. Wes was banished to his own private prison, far from sight, where he would remain until he was rescued by the Constant's other Survivors (being the kind soul that he is, Wes holds no grudge against Maxwell... though he does continue to give him the silent treatment.)\nHad Wes known what fate awaited him on his last day on Earth, he likely wouldn't have done anything differently. In truth, there is a part of him that is happy to be in the Constant with the other Survivors - for who could be in greater need of cheering up than those poor souls?"
+msgstr "Apesar de todo azar que teve na vida, nunca foi o feitio de Wes pronunciar uma única reclamação. Em vez de ficar remoendo seus próprios problemas, ele resolveu se dedicar a fazer os outros sorrirem... mesmo que seja à custa dele.\nA viagem dele até A Constante não foi nada mais do que uma trágica comédia de erros. Após uma série de infortúnios, Wes acabou acidentalmente tomando o lugar de um estranho que estava prestes a ser apanhado pelas garras de um portal sombrio, o qual levava para A Constante. Sua chegada inesperada enfureceu o Rei do Pesadelo, que se vingou na hora do pobre mímico por interferir em seus planos. Wes foi banido para uma prisão individual, longe dos olhares, onde permaneceria até ser resgatado pelos outros sobreviventes da Constante (por ser uma alma gentil, Wes não guarda nenhum rancor de Maxwell... embora continue sem falar com ele).\nSe Wes soubesse o que o destino lhe reservava em seu último dia na Terra, ele provavelmente não teria feito nada de diferente. Na verdade, uma parte dele se sente muito feliz por estar na Constante com os outros sobreviventes: afinal, quem precisa mais de animação do que essas pobres almas?"
+
+#. STRINGS.CHARACTER_BIOS.woodie.4.desc
+msgctxt "STRINGS.CHARACTER_BIOS.woodie.4.desc"
+msgid "As the power of the moon has grown, so too have the effects of Woodie's curse. Woodie soon found that his form would shift into not only the Werebeaver, but a Weremoose and Weregoose as well. As his changing forms became more unpredictable, Woodie resolved to find a way to have more control over his curse. Using every bit of knowledge he'd gained from his time in the Constant (and some additional tips from Ms. Wickerbottom) he soon discovered that his transformations could in fact be controlled. By fashioning representations of each of the three beasts and consuming them only when he wanted to invoke that form, Woodie now feels more comfortable in his own skin than he has in quite a while."
+msgstr "À medida que o poder da lua cresceu, também aumentaram os efeitos da maldição do Woodie. Woodie logo descobriu que sua forma mudaria não apenas para o Castorzomem, mas também para um Alceomem e um Gansomem. Conforme suas formas mutáveis se tornaram mais imprevisíveis, Woodie resolveu encontrar uma maneira de obter mais controle sobre sua maldição. Usando todo o conhecimento que adquiriu em seu tempo na Constante (somados a algumas dicas da Sra. Wickerbottom), ele logo descobriu que suas transformações podiam, na verdade, ser controladas. Criando representações de cada uma das três feras e consumindo-as apenas quando ele quer invocar cada forma, Woodie passou a se sentir mais à vontade em sua própria pele do que há muito tempo."
+
 #. STRINGS.CHARACTER_DESCRIPTIONS.wanda
 msgctxt "STRINGS.CHARACTER_DESCRIPTIONS.wanda"
 msgid "*Has excellent time management skills \n*Only as old as she feels \n*In a constant race against the clock"
@@ -2920,6 +2950,16 @@ msgstr "*É uma construtora habilidosa\n*Escapa ilesa do primeiro golpe da escur
 msgctxt "STRINGS.CHARACTER_DESCRIPTIONS.wurt"
 msgid "*At home in the swamp \n*Has big plans for Merm-kind \n*Is a vegetarian"
 msgstr "*Sente-se em casa no pântano \n*Tem grandes planos para o povo sereio \n*É vegetariana"
+
+#. STRINGS.CHARACTER_DETAILS.STARTING_ITEMS_TITLE
+msgctxt "STRINGS.CHARACTER_DETAILS.STARTING_ITEMS_TITLE"
+msgid "Enters the Constant With"
+msgstr "Entra na Constante com"
+
+#. STRINGS.CHARACTER_DETAILS.SURVIVABILITY_TITLE
+msgctxt "STRINGS.CHARACTER_DETAILS.SURVIVABILITY_TITLE"
+msgid "Odds of Survival"
+msgstr "Sobrevivência"
 
 #. STRINGS.CHARACTER_QUOTES.wormwood
 msgctxt "STRINGS.CHARACTER_QUOTES.wormwood"
@@ -3686,6 +3726,11 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.abigail_dessert"
 msgid "It's bittersweet having Abigail so close, yet so far."
 msgstr "É agridoce ter Abigail tão perto e, ao mesmo tempo, tão longe."
 
+#. STRINGS.SKIN_DESCRIPTIONS.amulet_red_occulteye
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.amulet_red_occulteye"
+msgid "This Life Giving Amulet was crafted in Battlemaster Pugna's Forge."
+msgstr "Este amuleto da vida foi feito na Forja do Mestre de Batalha Pugna."
+
 #. STRINGS.SKIN_DESCRIPTIONS.bedroll_furry_quilt_polkadot_blue_agean
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.bedroll_furry_quilt_polkadot_blue_agean"
 msgid "Nothing says \"bedtime\" quite like a bunch of little fabric squares sewn into one bigger, 'dotted blue' fabric square."
@@ -3726,10 +3771,20 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.body_wes_dessert"
 msgid "A little sweetness makes survival worthwhile."
 msgstr "Um pouco de doçura faz a sobrevivência valer a pena."
 
+#. STRINGS.SKIN_DESCRIPTIONS.body_winona_gladiator
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.body_winona_gladiator"
+msgid "An apron to wear to the sweltering fires of The Forge."
+msgstr "Um avental para usar nos fogos sufocantes da Forja."
+
 #. STRINGS.SKIN_DESCRIPTIONS.body_wx78_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.body_wx78_dessert"
 msgid "Baked with the spiciest ginger."
 msgstr "Assado com o gengibre mais picante."
+
+#. STRINGS.SKIN_DESCRIPTIONS.eyebrellahat_crystal
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.eyebrellahat_crystal"
+msgid "Somewhere in the Constant there's a Deerclops missing her contact lens."
+msgstr "Em algum lugar da Constante, há um Cervoclope sem sua lente de contato."
 
 #. STRINGS.SKIN_DESCRIPTIONS.feet_wathgrithr_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.feet_wathgrithr_dessert"
@@ -3745,6 +3800,11 @@ msgstr "Sapatos lindos de morango."
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.feet_wes_dessert"
 msgid "There's gum on these shoes."
 msgstr "Tem chiclete nestes sapatos."
+
+#. STRINGS.SKIN_DESCRIPTIONS.firestaff_meteor
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.firestaff_meteor"
+msgid "This fire staff is strangely reminiscent of the Infernal Staff found in The Forge."
+msgstr "Esse cajado de fogo estranhamente lembra o cajado infernal encontrado na Forja."
 
 #. STRINGS.SKIN_DESCRIPTIONS.footballhat_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.footballhat_dessert"
@@ -3780,6 +3840,41 @@ msgstr "Um guardião de goma contra a escuridão."
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.legs_pj_polkadot_blue_agean"
 msgid "No dotted pajama coral were harmed in the making of these 'dotted blue' colored naptime pants."
 msgstr "Nenhum coral foi ferido na fabricação destas calças de soneca \"azul pontilhadas\"."
+
+#. STRINGS.SKIN_DESCRIPTIONS.legs_winona_gladiator
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.legs_winona_gladiator"
+msgid "Breathable trousers to withstand the sweltering heat of The Forge."
+msgstr "Calças respiráveis para aguentar o calor sufocante da Forja."
+
+#. STRINGS.SKIN_DESCRIPTIONS.legs_wormwood_cactus
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.legs_wormwood_cactus"
+msgid "Look right at home scampering through the hot and arid deserts of the Constant."
+msgstr "Parece estar confortável correndo pelos desertos quentes e áridos da Constante."
+
+#. STRINGS.SKIN_DESCRIPTIONS.legs_wx78_gladiator
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.legs_wx78_gladiator"
+msgid "This backplate was cast in the fires of The Forge."
+msgstr "Essa placa dorsal foi forjada nos fogos da Forja."
+
+#. STRINGS.SKIN_DESCRIPTIONS.loading_eyeofthestorm_trailer
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.loading_eyeofthestorm_trailer"
+msgid "Few things can set the Queen of the Constant herself on edge..."
+msgstr "Poucas coisas conseguem irritar a Rainha da Constante..."
+
+#. STRINGS.SKIN_DESCRIPTIONS.loading_merm
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.loading_merm"
+msgid "Merms inhabited the marshes of The Constant long before humans, and will probably exist long after."
+msgstr "Sereios habitavam os pântanos da Constante muito antes dos humanos, e provavelmente existirão por muito tempo depois."
+
+#. STRINGS.SKIN_DESCRIPTIONS.loading_willowfire
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.loading_willowfire"
+msgid "Willow always regarded being brought to The Constant as a new beginning. It allowed her to leave everything behind, after all."
+msgstr "Willow sempre considerou sua presença na Constante como um novo começo. Isso permitiu a ela deixar tudo para trás, tudo mesmo."
+
+#. STRINGS.SKIN_DESCRIPTIONS.loading_woodie_trailer
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.loading_woodie_trailer"
+msgid "When prickly pines go on the attack, you can count on the Constant's own lumberjack."
+msgstr "Quando pinheiros espinhosos atacam, você pode contar com o próprio lenhador da Constante."
 
 #. STRINGS.SKIN_DESCRIPTIONS.nightsword_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.nightsword_dessert"
@@ -3841,10 +3936,25 @@ msgctxt "STRINGS.SKIN_DESCRIPTIONS.profileflair_birdtrap_insect"
 msgid "Set your profile icon to a Skittering Bird Trap."
 msgstr "Defina seu ícone de perfil com uma Armadilha de Passarinhos Rastejante."
 
+#. STRINGS.SKIN_DESCRIPTIONS.profileflair_krampus
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.profileflair_krampus"
+msgid "Set your profile icon to Krampus.\n\nThe Krampus is compelled to visit all naughty denizens of The Constant."
+msgstr "Defina seu ícone de perfil com um Krampus.\n\nO Krampus é compelido a visitar todos os habitantes da Constante."
+
+#. STRINGS.SKIN_DESCRIPTIONS.profileflair_wererabbit
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.profileflair_wererabbit"
+msgid "Set your profile icon to a grinning bunnyman.\n\nBunnymen make their homes deep in the caverns of The Constant."
+msgstr "Defina seu ícone de perfil com um coelhosomem sorridente.\n\nOs coelhosomens constroem suas casas nas cavernas profundas da Constante."
+
 #. STRINGS.SKIN_DESCRIPTIONS.spear_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.spear_dessert"
 msgid "There's nothing sweet about the licking they're in for!"
 msgstr "A surra que eles vão levar não tem nada de doce!"
+
+#. STRINGS.SKIN_DESCRIPTIONS.warly_chef
+msgctxt "STRINGS.SKIN_DESCRIPTIONS.warly_chef"
+msgid "Being trapped in the Constant has given Warly plenty of time to perfect his signature recipes."
+msgstr "Ficar preso na Constante deu a Warly bastante tempo para aperfeiçoar suas receitas características."
 
 #. STRINGS.SKIN_DESCRIPTIONS.wathgrithr_dessert
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.wathgrithr_dessert"
@@ -4036,6 +4146,11 @@ msgctxt "STRINGS.SKIN_NAMES.playerportrait_bg_birdtrap_insect"
 msgid "Skittering Bird Trap Portrait"
 msgstr "Retrato de Armadilha de Passarinhos Rastejante"
 
+#. STRINGS.SKIN_NAMES.playerportrait_bg_lavaarena
+msgctxt "STRINGS.SKIN_NAMES.playerportrait_bg_lavaarena"
+msgid "The Forge Portrait"
+msgstr "Retrato da Forja"
+
 #. STRINGS.SKIN_NAMES.profileflair_birdtrap_insect
 msgctxt "STRINGS.SKIN_NAMES.profileflair_birdtrap_insect"
 msgid "Skittering Bird Trap"
@@ -4121,6 +4236,11 @@ msgctxt "STRINGS.THANKS_POPUP.TOT"
 msgid "Wishing you fair winds and following seas\non the Turn of Tides!"
 msgstr "Desejamos a você bons ventos e um mar tranquilo\nna Virada das Marés!"
 
+#. STRINGS.UI.ACHIEVEMENTS.LAVAARENA.CATEGORIES.encore
+msgctxt "STRINGS.UI.ACHIEVEMENTS.LAVAARENA.CATEGORIES.encore"
+msgid "Forge Mastery"
+msgstr "Domínio da Forja"
+
 #. STRINGS.UI.ACHIEVEMENTS.LAVAARENA.CATEGORIES.wintime
 msgctxt "STRINGS.UI.ACHIEVEMENTS.LAVAARENA.CATEGORIES.wintime"
 msgid "Speed Runs"
@@ -4195,6 +4315,21 @@ msgstr "Verde-azulado"
 msgctxt "STRINGS.UI.COMMANDWHEEL.WHISPER"
 msgid "Whisper"
 msgstr "Sussurrar"
+
+#. STRINGS.UI.COMPENDIUM.TOOLTIP_CHARACTERDETAILS
+msgctxt "STRINGS.UI.COMPENDIUM.TOOLTIP_CHARACTERDETAILS"
+msgid "The survivors of the Constant"
+msgstr "Os sobreviventes da Constante"
+
+#. STRINGS.UI.COMPENDIUM.TOOLTIP_COOKBOOKPANEL
+msgctxt "STRINGS.UI.COMPENDIUM.TOOLTIP_COOKBOOKPANEL"
+msgid "The Constant's guide to cookery"
+msgstr "Guia de Culinária da Constante"
+
+#. STRINGS.UI.COMPENDIUM.TOOLTIP_PLANTREGISTRY
+msgctxt "STRINGS.UI.COMPENDIUM.TOOLTIP_PLANTREGISTRY"
+msgid "The Constant gardener's almanac"
+msgstr "Almanaque do jardineiro da Constante"
 
 #. STRINGS.UI.CONTROLSSCREEN.CONTROLS.14
 msgctxt "STRINGS.UI.CONTROLSSCREEN.CONTROLS.14"
@@ -4435,6 +4570,11 @@ msgstr "Variedade Inicial de Recursos"
 msgctxt "STRINGS.UI.CUSTOMIZATIONSCREEN.PRESETLEVELDESC.ENDLESS"
 msgid "A never-ending Don't Starve sandbox.\nResurrection is always available via the Florid Postern."
 msgstr "Um sandbox infinito de Don't Starve.\nA ressurreição está sempre disponível na Poterna Ornamentada."
+
+#. STRINGS.UI.CUSTOMIZATIONSCREEN.PRESETLEVELDESC.LAVAARENA
+msgctxt "STRINGS.UI.CUSTOMIZATIONSCREEN.PRESETLEVELDESC.LAVAARENA"
+msgid "Dare you prove yourself in The Forge?"
+msgstr "Você se atreve a provar sua força na Forja?"
 
 #. STRINGS.UI.CUSTOMIZATIONSCREEN.PRESETLEVELDESC.RELAXED
 msgctxt "STRINGS.UI.CUSTOMIZATIONSCREEN.PRESETLEVELDESC.RELAXED"
@@ -4710,6 +4850,11 @@ msgstr "Lançamento"
 msgctxt "STRINGS.UI.MAINSCREEN.ENTERPRODUCTKEY"
 msgid "Enter Key"
 msgstr "Inserir chave"
+
+#. STRINGS.UI.MAINSCREEN.FESTIVALEVENT.LAVAARENA
+msgctxt "STRINGS.UI.MAINSCREEN.FESTIVALEVENT.LAVAARENA"
+msgid "Enter the Forge"
+msgstr "Entre na Forja"
 
 #. STRINGS.UI.MAINSCREEN.FREEPLAY
 msgctxt "STRINGS.UI.MAINSCREEN.FREEPLAY"

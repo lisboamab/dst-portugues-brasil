@@ -47,6 +47,7 @@ end
 
 modimport("scripts/ptbr_cache.lua")
 AtualizarTextosCopiados(Traducao)
+AtualizarTextosDeOutrosMods(Traducao)
 
 if GetModConfigData("falas_servidor") then
     modimport("scripts/ptbr_falas.lua")
